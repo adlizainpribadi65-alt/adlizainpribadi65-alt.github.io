@@ -2424,10 +2424,10 @@
 
       <!-- Filter Kategori Proyek -->
       <div class="filter-wrapper">
-        <button class="filter-btn active" onclick="filterProjects('all')">Semua Live Demo (6)</button>
-        <button class="filter-btn" onclick="filterProjects('web')">Aplikasi Web &amp; Full-Stack</button>
-        <button class="filter-btn" onclick="filterProjects('spk')">Sistem Keputusan (SPK)</button>
-        <button class="filter-btn" onclick="filterProjects('client')">Web Interaktif &amp; Klien</button>
+        <button class="filter-btn active" onclick="filterProjects('all', this)">Semua Live Demo (6)</button>
+        <button class="filter-btn" onclick="filterProjects('web', this)">Aplikasi Web &amp; Full-Stack</button>
+        <button class="filter-btn" onclick="filterProjects('spk', this)">Sistem Keputusan (SPK)</button>
+        <button class="filter-btn" onclick="filterProjects('client', this)">Web Interaktif &amp; Klien</button>
       </div>
 
       <div class="projects-grid" id="projectsContainer">
@@ -2581,7 +2581,7 @@
           </div>
         </div>
 
-        <!-- Proyek 5: Lumiere E-Commerce Full-Stack -->
+        <!-- Proyek 5: A'dosy Shop — E-Commerce Full-Stack -->
         <div class="project-card spotlight-card" data-category="web data">
           <div class="project-top">
             <div class="project-header-row">
@@ -2592,7 +2592,7 @@
               <div class="project-icon-box" style="background: rgba(236, 72, 153, 0.12); color: #f472b6; border: 1px solid rgba(236, 72, 153, 0.25);">
                 <i class="fa-solid fa-cart-shopping"></i>
               </div>
-              <h3 class="project-name">Lumiere E-Commerce Full-Stack</h3>
+              <h3 class="project-name">A'dosy Shop — E-Commerce Full-Stack</h3>
             </div>
             <p class="project-summary">
               Platform toko online full-stack modern berbasis Python + SQLite + Glassmorphism SPA. Dilengkapi katalog produk, keranjang slide drawer, 8 metode pembayaran, kode promo, dan dashboard admin CRUD lengkap.
@@ -3218,10 +3218,12 @@
     }
 
     // 5. FILTER PROYEK DENGAN ANIMASI
-    function filterProjects(category) {
+    function filterProjects(category, activeBtn) {
       const buttons = document.querySelectorAll('.filter-btn');
       buttons.forEach(btn => btn.classList.remove('active'));
-      event.target.classList.add('active');
+      if (activeBtn) {
+        activeBtn.classList.add('active');
+      }
 
       const cards = document.querySelectorAll('.project-card');
       cards.forEach(card => {
