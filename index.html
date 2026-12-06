@@ -1680,6 +1680,238 @@
       font-family: var(--font-mono);
     }
 
+    /* ==========================================================================
+       IT SYSTEM ARCHITECTURE & ANIMATED PIPELINE DIAGRAM
+       ========================================================================== */
+    .pipeline-wrapper {
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px 22px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 10px 30px rgba(0, 0, 0, 0.22);
+    }
+
+    html[data-theme="light"] .pipeline-wrapper {
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    .pipeline-grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+      background-size: 24px 24px;
+      mask-image: radial-gradient(ellipse 85% 80% at 50% 50%, #000 50%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 85% 80% at 50% 50%, #000 50%, transparent 100%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .pipeline-nodes {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Animated horizontal data conduit SVG behind nodes on desktop */
+    .pipeline-svg-track {
+      position: absolute;
+      top: 44px;
+      left: 8%;
+      width: 84%;
+      height: 24px;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .pipeline-track-base {
+      stroke: var(--border);
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .pipeline-track-flow {
+      stroke: url(#pipeGrad);
+      stroke-width: 2.5;
+      stroke-dasharray: 8 10;
+      fill: none;
+      animation: dataStream 1.4s linear infinite;
+    }
+
+    @keyframes dataStream {
+      from { stroke-dashoffset: 36; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    .pipe-node {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 14px;
+      position: relative;
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .reveal.visible .pipe-node {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal.visible .pipe-node:nth-child(1) { transition-delay: 0.05s; }
+    .reveal.visible .pipe-node:nth-child(2) { transition-delay: 0.16s; }
+    .reveal.visible .pipe-node:nth-child(3) { transition-delay: 0.27s; }
+    .reveal.visible .pipe-node:nth-child(4) { transition-delay: 0.38s; }
+
+    .pipe-node:hover,
+    .pipe-node.node-active {
+      border-color: rgba(59, 130, 246, 0.55);
+      background: var(--card-hover);
+      transform: translateY(-4px);
+      box-shadow: 0 10px 26px -6px rgba(37, 99, 235, 0.28);
+    }
+
+    .pipe-node-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .pipe-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.05rem;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent-text);
+      transition: transform 0.25s ease;
+    }
+
+    .pipe-node:hover .pipe-icon,
+    .pipe-node.node-active .pipe-icon {
+      transform: scale(1.08);
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .pipe-step {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--text-subtle);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .pipe-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 5px;
+      letter-spacing: -0.01em;
+    }
+
+    .pipe-desc {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.48;
+      margin-bottom: 10px;
+    }
+
+    .pipe-tech {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--accent-text);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .pipe-telemetry-bar {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      position: relative;
+      z-index: 2;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    .telemetry-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .telemetry-pulse {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 8px var(--success);
+      animation: statusPulse 1.8s infinite;
+    }
+
+    .telemetry-val {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    @media (max-width: 860px) {
+      .pipeline-wrapper {
+        padding: 16px 12px 14px;
+      }
+      .pipeline-svg-track {
+        display: none;
+      }
+      .pipeline-nodes {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
+      .pipe-node {
+        padding: 12px 10px;
+      }
+      .pipe-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 0.85rem;
+      }
+      .pipe-title {
+        font-size: 0.82rem;
+      }
+      .pipe-desc {
+        font-size: 0.7rem;
+      }
+      .pipe-tech {
+        font-size: 0.63rem;
+      }
+      .pipe-telemetry-bar {
+        font-size: 0.68rem;
+        gap: 8px 12px;
+      }
+    }
+
     /* KONTAK */
     .contact-card {
       background: var(--card-bg);
@@ -2385,6 +2617,269 @@
           <p class="vision-commitment">
             <strong>Implementasi bagi Perusahaan:</strong> Membina komunikasi yang sehat dengan rekan kerja, disiplin memenuhi tenggat waktu proyek, dan senantiasa menjaga kerahasiaan serta etika bisnis perusahaan.
           </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARSITEKTUR SISTEM & ALUR KERJA IT -->
+    <section id="architecture" class="reveal">
+      <div class="section-head">
+        <span class="section-tag"><i class="fa-solid fa-diagram-project"></i> System Engineering Pipeline</span>
+        <h2 class="section-title">Arsitektur &amp; Alur Kerja Sistem</h2>
+        <p class="section-desc">Gambaran teknis bagaimana saya merancang sistem dari antarmuka pengguna hingga pemrosesan data, keamanan, dan deployment produksi.</p>
+      </div>
+
+      <div class="it-pipeline-card">
+        <div class="pipeline-conduit"></div>
+        <div class="pipeline-flow" id="pipelineFlow">
+          
+          <div class="pipeline-node node-active" data-step="1">
+            <div class="node-head">
+              <div class="node-icon"><i class="fa-solid fa-desktop"></i></div>
+              <span class="node-step">NODE 01</span>
+            </div>
+            <div class="node-title">Client &amp; UI Layer</div>
+            <div class="node-stack">JS ES6+ &bull; Glassmorphism SPA</div>
+            <div class="node-desc">Antarmuka responsif, validasi form real-time, dan manajemen state cepat di sisi browser.</div>
+          </div>
+
+          <div class="pipeline-node" data-step="2">
+            <div class="node-head">
+              <div class="node-icon"><i class="fa-solid fa-microchip"></i></div>
+              <span class="node-step">NODE 02</span>
+            </div>
+            <div class="node-title">API &amp; Logic Engine</div>
+            <div class="node-stack">Python &bull; PHP &bull; AHP-SAW</div>
+            <div class="node-desc">Pemrosesan logika bisnis, autentikasi PBKDF2, proteksi CSRF, dan matriks keputusan.</div>
+          </div>
+
+          <div class="pipeline-node" data-step="3">
+            <div class="node-head">
+              <div class="node-icon"><i class="fa-solid fa-database"></i></div>
+              <span class="node-step">NODE 03</span>
+            </div>
+            <div class="node-title">Data &amp; Automation</div>
+            <div class="node-stack">SQLite &bull; MySQL &bull; SheetJS</div>
+            <div class="node-desc">Skema basis data relasional terstruktur serta generator laporan Excel (.xlsx) &amp; CSV otomatis.</div>
+          </div>
+
+          <div class="pipeline-node" data-step="4">
+            <div class="node-head">
+              <div class="node-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+              <span class="node-step">NODE 04</span>
+            </div>
+            <div class="node-title">Deploy &amp; Reliability</div>
+            <div class="node-stack">Git &bull; GitHub Pages &bull; CI</div>
+            <div class="node-desc">Pengujian fungsional, version control rapi, dan perilisan aplikasi siap pakai secara publik.</div>
+          </div>
+
+        </div>
+
+        <div class="telemetry-bar">
+          <span class="telemetry-item"><span class="telemetry-pulse"></span> PIPELINE STATUS: <strong>ACTIVE</strong></span>
+          <span class="telemetry-item"><i class="fa-solid fa-shield-halved" style="color: #60a5fa;"></i> SECURITY: <strong>PBKDF2 + CSRF</strong></span>
+          <span class="telemetry-item"><i class="fa-solid fa-gauge-high" style="color: #34d399;"></i> DATA FLOW: <strong>END-TO-END AUTOMATED</strong></span>
+          <span class="telemetry-item"><i class="fa-solid fa-code-branch" style="color: #a78bfa;"></i> ARCHITECTURE: <strong>MODULAR &amp; SCALABLE</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARSITEKTUR & ALUR KERJA SISTEM IT (ANIMATED PIPELINE) -->
+    <section id="architecture" class="reveal">
+      <div class="section-head">
+        <span class="section-tag"><i class="fa-solid fa-diagram-project"></i> System Architecture Pipeline</span>
+        <h2 class="section-title">Alur Rekayasa &amp; Arsitektur Sistem</h2>
+        <p class="section-desc">Setiap aplikasi dibangun dengan standar arsitektur modern yang terstruktur dari antarmuka pengguna hingga otomatisasi data dan deployment produksi.</p>
+      </div>
+
+      <div class="pipeline-wrapper">
+        <div class="pipeline-grid-bg"></div>
+
+        <!-- Animated Data Stream SVG -->
+        <svg class="pipeline-svg-track" viewBox="0 0 800 24" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="pipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#2563eb" />
+              <stop offset="50%" stop-color="#38bdf8" />
+              <stop offset="100%" stop-color="#10b981" />
+            </linearGradient>
+          </defs>
+          <line x1="0" y1="12" x2="800" y2="12" class="pipeline-track-base" />
+          <line x1="0" y1="12" x2="800" y2="12" class="pipeline-track-flow" />
+        </svg>
+
+        <div class="pipeline-nodes" id="pipelineNodes">
+          <div class="pipe-node node-active">
+            <div class="pipe-node-top">
+              <div class="pipe-icon"><i class="fa-solid fa-desktop"></i></div>
+              <span class="pipe-step">NODE 01</span>
+            </div>
+            <div class="pipe-title">Frontend &amp; Client UI</div>
+            <div class="pipe-desc">Antarmuka SPA responsif, ringan, dan interaktif dengan state management sisi klien.</div>
+            <div class="pipe-tech"><i class="fa-solid fa-circle-nodes"></i> JS ES6+ &bull; React &bull; CSS3</div>
+          </div>
+
+          <div class="pipe-node">
+            <div class="pipe-node-top">
+              <div class="pipe-icon"><i class="fa-solid fa-microchip"></i></div>
+              <span class="pipe-step">NODE 02</span>
+            </div>
+            <div class="pipe-title">API &amp; Logic Engine</div>
+            <div class="pipe-desc">Pemrosesan logika bisnis, autentikasi PBKDF2, proteksi CSRF, dan kalkulasi SPK AHP-SAW.</div>
+            <div class="pipe-tech"><i class="fa-solid fa-circle-nodes"></i> Python &bull; PHP &bull; REST API</div>
+          </div>
+
+          <div class="pipe-node">
+            <div class="pipe-node-top">
+              <div class="pipe-icon"><i class="fa-solid fa-database"></i></div>
+              <span class="pipe-step">NODE 03</span>
+            </div>
+            <div class="pipe-title">Database &amp; Otomasi</div>
+            <div class="pipe-desc">Struktur basis data relasional terindeks serta generator ekspor Excel/PDF otomatis.</div>
+            <div class="pipe-tech"><i class="fa-solid fa-circle-nodes"></i> SQLite &bull; MySQL &bull; SheetJS</div>
+          </div>
+
+          <div class="pipe-node">
+            <div class="pipe-node-top">
+              <div class="pipe-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+              <span class="pipe-step">NODE 04</span>
+            </div>
+            <div class="pipe-title">Production &amp; Deploy</div>
+            <div class="pipe-desc">Pengujian performa, version control Git, dan deployment live siap pakai oleh tim perusahaan.</div>
+            <div class="pipe-tech"><i class="fa-solid fa-circle-nodes"></i> Git &bull; GitHub Pages &bull; CI</div>
+          </div>
+        </div>
+
+        <div class="pipe-telemetry-bar">
+          <div class="telemetry-item">
+            <span class="telemetry-pulse"></span>
+            <span>PIPELINE STATUS: <span class="telemetry-val" style="color: var(--success-text);">ACTIVE</span></span>
+          </div>
+          <div class="telemetry-item">
+            <i class="fa-solid fa-shield-halved" style="color: var(--accent-text);"></i>
+            <span>SECURITY: <span class="telemetry-val">PBKDF2 + CSRF</span></span>
+          </div>
+          <div class="telemetry-item">
+            <i class="fa-solid fa-gauge-high" style="color: var(--accent-text);"></i>
+            <span>RESPONSE: <span class="telemetry-val">&lt; 25ms</span></span>
+          </div>
+          <div class="telemetry-item">
+            <i class="fa-solid fa-code-commit" style="color: var(--accent-text);"></i>
+            <span>STACK: <span class="telemetry-val">FULL-STACK READY</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARSITEKTUR SISTEM & ALUR KERJA IT ANIMASI -->
+    <section id="architecture" class="reveal">
+      <div class="section-head">
+        <span class="section-tag"><i class="fa-solid fa-diagram-project"></i> Engineering Blueprint</span>
+        <h2 class="section-title">Arsitektur &amp; Alur Kerja Sistem</h2>
+        <p class="section-desc">Gambaran bagaimana setiap aplikasi web yang saya bangun mengalir dari antarmuka pengguna, logika server &amp; algoritma keputusan, hingga otomasi database dan deployment produksi.</p>
+      </div>
+
+      <div class="it-arch-wrapper">
+        <div class="it-arch-topbar">
+          <div class="it-arch-label">
+            <i class="fa-solid fa-microchip" style="color: var(--accent-text);"></i>
+            <span>SYSTEM_PIPELINE // END_TO_END_ARCHITECTURE</span>
+          </div>
+          <div class="it-arch-status">
+            <span class="status-dot"></span>
+            <span>DATA STREAM: ACTIVE</span>
+          </div>
+        </div>
+
+        <div class="pipeline-flow" id="itPipeline">
+          <!-- Node 1 -->
+          <div class="pipeline-node node-active" data-step="0">
+            <div>
+              <div class="node-step-row">
+                <span class="node-step-id">01 · CLIENT UI</span>
+                <div class="node-icon"><i class="fa-solid fa-desktop"></i></div>
+              </div>
+              <h4 class="node-title">Frontend &amp; UX</h4>
+              <p class="node-desc">Antarmuka responsif, bento grid, real-time filtering, dan visualisasi grafik interaktif.</p>
+            </div>
+            <div class="node-stack">HTML5 · CSS3 · JS ES6+</div>
+          </div>
+
+          <!-- Connector 1 -->
+          <div class="pipeline-connector">
+            <div class="conduit-line"></div>
+            <i class="fa-solid fa-chevron-right conduit-arrow"></i>
+          </div>
+
+          <!-- Node 2 -->
+          <div class="pipeline-node" data-step="1">
+            <div>
+              <div class="node-step-row">
+                <span class="node-step-id">02 · CORE LOGIC</span>
+                <div class="node-icon"><i class="fa-solid fa-gears"></i></div>
+              </div>
+              <h4 class="node-title">Backend &amp; Algoritma</h4>
+              <p class="node-desc">REST API, autentikasi PBKDF2/CSRF, serta perhitungan matriks keputusan AHP-SAW.</p>
+            </div>
+            <div class="node-stack">Python · PHP · REST API</div>
+          </div>
+
+          <!-- Connector 2 -->
+          <div class="pipeline-connector">
+            <div class="conduit-line"></div>
+            <i class="fa-solid fa-chevron-right conduit-arrow"></i>
+          </div>
+
+          <!-- Node 3 -->
+          <div class="pipeline-node" data-step="2">
+            <div>
+              <div class="node-step-row">
+                <span class="node-step-id">03 · DATA LAYER</span>
+                <div class="node-icon"><i class="fa-solid fa-database"></i></div>
+              </div>
+              <h4 class="node-title">Database &amp; Ekspor</h4>
+              <p class="node-desc">Relasi SQL terstruktur, audit log otomatis, serta generator laporan Excel (.xlsx) instan.</p>
+            </div>
+            <div class="node-stack">MySQL · SQLite · SheetJS</div>
+          </div>
+
+          <!-- Connector 3 -->
+          <div class="pipeline-connector">
+            <div class="conduit-line"></div>
+            <i class="fa-solid fa-chevron-right conduit-arrow"></i>
+          </div>
+
+          <!-- Node 4 -->
+          <div class="pipeline-node" data-step="3">
+            <div>
+              <div class="node-step-row">
+                <span class="node-step-id">04 · PRODUCTION</span>
+                <div class="node-icon"><i class="fa-solid fa-rocket"></i></div>
+              </div>
+              <h4 class="node-title">Deploy &amp; Skalabilitas</h4>
+              <p class="node-desc">Version control rapi, siap di-deploy ke cloud maupun server lokal operasional perusahaan.</p>
+            </div>
+            <div class="node-stack">Git · GitHub Pages · Railway</div>
+          </div>
+        </div>
+
+        <div class="it-telemetry-bar">
+          <div class="telemetry-item">
+            <i class="fa-solid fa-shield-halved" style="color: #34d399;"></i>
+            <span>Security: <strong>PBKDF2 + CSRF</strong></span>
+          </div>
+          <div class="telemetry-item">
+            <i class="fa-solid fa-bolt" style="color: #60a5fa;"></i>
+            <span>Export Speed: <strong>&lt; 1s (.xlsx)</strong></span>
+          </div>
+          <div class="telemetry-item">
+            <i class="fa-solid fa-mobile-screen" style="color: #a855f7;"></i>
+            <span>Layout: <strong>100% Responsive</strong></span>
+          </div>
+          <div class="telemetry-item">
+            <i class="fa-solid fa-code-branch" style="color: #fbbf24;"></i>
+            <span>Workflow: <strong>Git CI Ready</strong></span>
+          </div>
         </div>
       </div>
     </section>
@@ -3272,13 +3767,36 @@
 
     document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-    // Dynamic Header elevation & shadow on scroll
+    // Dynamic Header elevation & shadow on scroll + IT Pipeline sequential animation
     const siteHeaderEl = document.getElementById('siteHeader');
+    const pipelineNodes = document.querySelectorAll('#pipelineNodes .pipe-node');
+    let activeNodeIdx = 0;
+
+    if (pipelineNodes.length > 0) {
+      setInterval(() => {
+        pipelineNodes.forEach(n => n.classList.remove('node-active'));
+        activeNodeIdx = (activeNodeIdx + 1) % pipelineNodes.length;
+        pipelineNodes[activeNodeIdx].classList.add('node-active');
+      }, 2000);
+    }
+
     window.addEventListener('scroll', () => {
       if (window.scrollY > 25) {
         siteHeaderEl.classList.add('scrolled');
       } else {
         siteHeaderEl.classList.remove('scrolled');
+      }
+
+      // Sync pipeline node highlight softly with scroll position when section is visible
+      const archSection = document.getElementById('architecture');
+      if (archSection && pipelineNodes.length > 0) {
+        const rect = archSection.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.8 && rect.bottom > 0) {
+          const progress = Math.min(Math.max((window.innerHeight * 0.8 - rect.top) / (rect.height + 150), 0), 0.99);
+          const scrollIdx = Math.floor(progress * pipelineNodes.length);
+          pipelineNodes.forEach((n, idx) => n.classList.toggle('node-active', idx === scrollIdx));
+          activeNodeIdx = scrollIdx;
+        }
       }
     }, { passive: true });
 
