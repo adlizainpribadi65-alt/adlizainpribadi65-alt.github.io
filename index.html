@@ -1,36 +1,42 @@
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Adli Zain Pribadi — Junior Web Developer | Software Developer | IT Solutions</title>
-  
+
   <!-- Primary Meta Tags -->
   <meta name="title" content="Adli Zain Pribadi — Junior Web Developer | Software Developer | IT Solutions">
-  <meta name="description" content="Lulusan S1 Teknik Informatika Universitas Bale Bandung dengan minat dan keahlian dalam pengembangan aplikasi web, sistem informasi, serta otomasi proses administrasi. Menguasai PHP, Python, JavaScript, MySQL, SQLite, dan teknologi web modern.">
+  <meta name="description"
+    content="Lulusan S1 Teknik Informatika Universitas Bale Bandung dengan minat dan keahlian dalam pengembangan aplikasi web, sistem informasi, serta otomasi proses administrasi. Menguasai PHP, Python, JavaScript, MySQL, SQLite, dan teknologi web modern.">
   <meta name="author" content="Adli Zain Pribadi">
 
   <!-- Open Graph / Media Sosial -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://adlizainpribadi65-alt.github.io/">
   <meta property="og:title" content="Adli Zain Pribadi — Junior Web Developer | Software Developer | IT Solutions">
-  <meta property="og:description" content="Portofolio resmi dan profil profesional Adli Zain Pribadi, S.Kom. Solusi teknologi terukur untuk efisiensi bisnis.">
+  <meta property="og:description"
+    content="Portofolio resmi dan profil profesional Adli Zain Pribadi, S.Kom. Solusi teknologi terukur untuk efisiensi bisnis.">
   <meta property="og:image" content="assets/adli.jpeg">
 
   <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%200%20100%20100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%200%20100%20100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
 
   <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-  <!-- Immediate Theme Check (Prevents Flash) -->
+  <!-- Immediate Theme Check (Prevents Flash - Default Light Bento UI) -->
   <script>
-    (function() {
+    (function () {
       const savedTheme = localStorage.getItem('portfolio-theme');
-      if (savedTheme === 'light') {
+      if (savedTheme !== 'dark') {
         document.documentElement.setAttribute('data-theme', 'light');
       }
     })();
@@ -49,16 +55,16 @@
       --border: rgba(255, 255, 255, 0.08);
       --border-subtle: rgba(255, 255, 255, 0.05);
       --border-focus: #3b82f6;
-      
+
       --text: #f4f4f7;
       --text-muted: #9ea0b0;
       --text-subtle: #67697b;
-      
+
       --accent: #2563eb;
       --accent-soft: rgba(37, 99, 235, 0.12);
       --accent-border: rgba(59, 130, 246, 0.28);
       --accent-text: #60a5fa;
-      
+
       --success: #10b981;
       --success-soft: rgba(16, 185, 129, 0.12);
       --success-border: rgba(16, 185, 129, 0.25);
@@ -82,16 +88,16 @@
       --border: rgba(15, 23, 42, 0.09);
       --border-subtle: rgba(15, 23, 42, 0.06);
       --border-focus: #2563eb;
-      
+
       --text: #0f172a;
       --text-muted: #475569;
       --text-subtle: #64748b;
-      
+
       --accent: #2563eb;
       --accent-soft: rgba(37, 99, 235, 0.08);
       --accent-border: rgba(37, 99, 235, 0.22);
       --accent-text: #1d4ed8;
-      
+
       --success: #059669;
       --success-soft: rgba(16, 185, 129, 0.1);
       --success-border: rgba(16, 185, 129, 0.25);
@@ -129,7 +135,7 @@
     }
 
     html[data-theme="light"] body::before {
-      background-image: 
+      background-image:
         radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.08) 0%, transparent 60%),
         linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
@@ -284,13 +290,16 @@
       width: 8px;
       height: 8px;
     }
+
     ::-webkit-scrollbar-track {
       background: var(--bg);
     }
+
     ::-webkit-scrollbar-thumb {
       background: rgba(148, 163, 184, 0.25);
       border-radius: 999px;
     }
+
     ::-webkit-scrollbar-thumb:hover {
       background: rgba(59, 130, 246, 0.55);
     }
@@ -338,13 +347,27 @@
     }
 
     @keyframes floatGlow {
-      0% { transform: translateY(0px) scale(0.95); opacity: 0.6; }
-      100% { transform: translateY(40px) scale(1.1); opacity: 0.9; }
+      0% {
+        transform: translateY(0px) scale(0.95);
+        opacity: 0.6;
+      }
+
+      100% {
+        transform: translateY(40px) scale(1.1);
+        opacity: 0.9;
+      }
     }
 
     @keyframes floatGlowReverse {
-      0% { transform: translateY(30px) scale(1.05); opacity: 0.5; }
-      100% { transform: translateY(-30px) scale(0.95); opacity: 0.85; }
+      0% {
+        transform: translateY(30px) scale(1.05);
+        opacity: 0.5;
+      }
+
+      100% {
+        transform: translateY(-30px) scale(0.95);
+        opacity: 0.85;
+      }
     }
 
     /* Background Blueprint Grid */
@@ -355,7 +378,7 @@
       left: 0;
       right: 0;
       bottom: 0;
-      background-image: 
+      background-image:
         radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.07) 0%, transparent 50%),
         linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
@@ -393,9 +416,17 @@
     }
 
     @keyframes rgbFlow {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-      100% { background-position: 0% 50%; }
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
     }
 
     .site-header .container {
@@ -480,8 +511,17 @@
     }
 
     @keyframes statusPulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.5; transform: scale(0.85); }
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(0.85);
+      }
     }
 
     /* Polished capsule nav container */
@@ -670,8 +710,17 @@
     }
 
     @keyframes pulseGreen {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.85); }
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.4;
+        transform: scale(0.85);
+      }
     }
 
     .hero-name {
@@ -715,8 +764,16 @@
     }
 
     @keyframes blink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
+
+      0%,
+      49% {
+        opacity: 1;
+      }
+
+      50%,
+      100% {
+        opacity: 0;
+      }
     }
 
     .hero-bio {
@@ -939,9 +996,17 @@
       border-radius: 50%;
     }
 
-    .dot-red { background: #ef4444; }
-    .dot-yellow { background: #f59e0b; }
-    .dot-green { background: #10b981; }
+    .dot-red {
+      background: #ef4444;
+    }
+
+    .dot-yellow {
+      background: #f59e0b;
+    }
+
+    .dot-green {
+      background: #10b981;
+    }
 
     .terminal-title {
       font-family: var(--font-mono);
@@ -966,7 +1031,8 @@
       transition: all 0.15s ease;
     }
 
-    .term-btn:hover, .term-btn.active {
+    .term-btn:hover,
+    .term-btn.active {
       background: var(--bg-subtle);
       color: var(--text);
       border-color: var(--border-focus);
@@ -1754,8 +1820,13 @@
     }
 
     @keyframes dataStream {
-      from { stroke-dashoffset: 36; }
-      to { stroke-dashoffset: 0; }
+      from {
+        stroke-dashoffset: 36;
+      }
+
+      to {
+        stroke-dashoffset: 0;
+      }
     }
 
     .pipe-node {
@@ -1774,10 +1845,21 @@
       transform: translateY(0);
     }
 
-    .reveal.visible .pipe-node:nth-child(1) { transition-delay: 0.05s; }
-    .reveal.visible .pipe-node:nth-child(2) { transition-delay: 0.16s; }
-    .reveal.visible .pipe-node:nth-child(3) { transition-delay: 0.27s; }
-    .reveal.visible .pipe-node:nth-child(4) { transition-delay: 0.38s; }
+    .reveal.visible .pipe-node:nth-child(1) {
+      transition-delay: 0.05s;
+    }
+
+    .reveal.visible .pipe-node:nth-child(2) {
+      transition-delay: 0.16s;
+    }
+
+    .reveal.visible .pipe-node:nth-child(3) {
+      transition-delay: 0.27s;
+    }
+
+    .reveal.visible .pipe-node:nth-child(4) {
+      transition-delay: 0.38s;
+    }
 
     .pipe-node:hover,
     .pipe-node.node-active {
@@ -1890,30 +1972,38 @@
       .pipeline-wrapper {
         padding: 16px 12px 14px;
       }
+
       .pipeline-svg-track {
         display: none;
       }
+
       .pipeline-nodes {
         grid-template-columns: repeat(2, 1fr);
         gap: 8px;
       }
+
       .pipe-node {
         padding: 12px 10px;
       }
+
       .pipe-icon {
         width: 30px;
         height: 30px;
         font-size: 0.85rem;
       }
+
       .pipe-title {
         font-size: 0.82rem;
       }
+
       .pipe-desc {
         font-size: 0.7rem;
       }
+
       .pipe-tech {
         font-size: 0.63rem;
       }
+
       .pipe-telemetry-bar {
         font-size: 0.68rem;
         gap: 8px 12px;
@@ -1947,7 +2037,7 @@
       z-index: 0;
     }
 
-    .contact-card > * {
+    .contact-card>* {
       position: relative;
       z-index: 1;
     }
@@ -2048,7 +2138,7 @@
       border-radius: 999px;
       font-size: 0.86rem;
       font-weight: 600;
-      box-shadow: 0 12px 32px rgba(0,0,0,0.6);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
       display: flex;
       align-items: center;
       gap: 10px;
@@ -2091,6 +2181,7 @@
         opacity: 0;
         transform: translateY(18px) scale(0.97);
       }
+
       to {
         opacity: 1;
         transform: translateY(0) scale(1);
@@ -2098,9 +2189,17 @@
     }
 
     /* Stagger reveal delays */
-    .delay-1 { transition-delay: 0.08s; }
-    .delay-2 { transition-delay: 0.16s; }
-    .delay-3 { transition-delay: 0.24s; }
+    .delay-1 {
+      transition-delay: 0.08s;
+    }
+
+    .delay-2 {
+      transition-delay: 0.16s;
+    }
+
+    .delay-3 {
+      transition-delay: 0.24s;
+    }
 
     /* Sticky Header Scrolled Elevation */
     header.site-header.scrolled {
@@ -2108,6 +2207,7 @@
       box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
       border-bottom-color: rgba(255, 255, 255, 0.12);
     }
+
     html[data-theme="light"] header.site-header.scrolled {
       background: rgba(255, 255, 255, 0.94);
       box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.1);
@@ -2121,9 +2221,11 @@
       .container {
         padding: 0 12px;
       }
+
       .site-header {
         padding-bottom: 5px;
       }
+
       .nav-inner {
         height: auto;
         flex-wrap: wrap;
@@ -2131,33 +2233,41 @@
         padding-bottom: 4px;
         gap: 6px;
       }
+
       .brand {
         gap: 8px;
       }
+
       .brand-avatar-rgb {
         width: 34px;
         height: 34px;
         padding: 2px;
       }
+
       .brand-name {
         font-size: 0.88rem;
       }
+
       .brand-role {
         font-size: 0.65rem;
       }
+
       .nav-actions {
         gap: 6px;
       }
+
       .btn-rgb-glow {
         font-size: 0.76rem;
         padding: 6px 10px;
         border-radius: 8px;
       }
+
       .theme-toggle-btn {
         width: 34px;
         height: 34px;
         font-size: 0.9rem;
       }
+
       /* Menu Kapsul Swipeable */
       .nav-links {
         display: flex;
@@ -2171,28 +2281,35 @@
         gap: 5px;
         margin-top: 2px;
       }
+
       .nav-links::-webkit-scrollbar {
         display: none;
       }
+
       .nav-links a {
         font-size: 0.76rem;
         padding: 5px 9px;
         flex-shrink: 0;
       }
+
       .hero-section {
         padding: 32px 0 20px;
       }
+
       .hero-grid {
         grid-template-columns: 1fr;
         gap: 20px;
       }
+
       .hero-name {
         font-size: 1.85rem;
         line-height: 1.2;
       }
+
       .hero-bio {
         font-size: 0.88rem;
       }
+
       .hero-avatar-card {
         max-width: 160px;
         margin: 0 auto;
@@ -2203,19 +2320,23 @@
         grid-template-columns: repeat(2, 1fr) !important;
         gap: 8px;
       }
+
       .value-card {
         padding: 12px 10px;
       }
+
       .value-card-icon {
         width: 32px;
         height: 32px;
         font-size: 0.88rem;
         margin-bottom: 6px;
       }
+
       .value-card h4 {
         font-size: 0.82rem;
         margin-bottom: 3px;
       }
+
       .value-card p {
         font-size: 0.72rem;
         line-height: 1.35;
@@ -2227,9 +2348,11 @@
         gap: 8px;
         padding: 10px;
       }
+
       .quick-info-num {
         font-size: 1.35rem;
       }
+
       .quick-info-label {
         font-size: 0.7rem;
       }
@@ -2239,57 +2362,70 @@
         grid-template-columns: repeat(2, 1fr) !important;
         gap: 10px;
       }
+
       .project-card {
         padding: 14px 10px;
       }
+
       .project-header-row {
         margin-bottom: 6px;
       }
+
       .project-category {
         font-size: 0.65rem;
       }
+
       .project-badge-live {
         font-size: 0.6rem;
         padding: 2px 6px;
       }
+
       .project-title-wrapper {
         gap: 6px;
         margin-bottom: 6px;
       }
+
       .project-icon-box {
         width: 30px;
         height: 30px;
         font-size: 0.85rem;
         border-radius: 7px;
       }
+
       .project-title-wrapper h3 {
         font-size: 0.86rem;
         line-height: 1.25;
       }
+
       .project-desc {
         font-size: 0.72rem;
         line-height: 1.38;
         margin-bottom: 8px;
       }
+
       .project-impact {
         font-size: 0.68rem;
         padding: 5px 6px;
         margin-bottom: 8px;
         line-height: 1.32;
       }
+
       .project-tech {
         gap: 4px;
         margin-bottom: 8px;
       }
+
       .project-tech .tag {
         font-size: 0.64rem;
         padding: 2px 5px;
       }
+
       .project-links {
         flex-direction: column;
         align-items: flex-start;
         gap: 5px;
       }
+
       .project-links a {
         font-size: 0.72rem;
         gap: 4px;
@@ -2300,19 +2436,23 @@
         grid-template-columns: repeat(2, 1fr) !important;
         gap: 8px;
       }
+
       .vision-card {
         padding: 14px 10px;
       }
+
       .vision-title {
         font-size: 0.9rem;
         margin-bottom: 6px;
       }
+
       .vision-body {
         font-size: 0.75rem;
         padding: 8px;
         margin-bottom: 6px;
         line-height: 1.4;
       }
+
       .vision-commitment {
         font-size: 0.68rem;
       }
@@ -2322,24 +2462,29 @@
         grid-template-columns: repeat(2, 1fr) !important;
         gap: 8px;
       }
+
       .cert-card {
         padding: 12px 10px;
         gap: 8px;
         flex-direction: column;
         align-items: flex-start;
       }
+
       .cert-icon {
         width: 32px;
         height: 32px;
         font-size: 0.95rem;
       }
+
       .cert-card h4 {
         font-size: 0.82rem;
         line-height: 1.25;
       }
+
       .cert-org {
         font-size: 0.68rem;
       }
+
       .cert-verify-link {
         font-size: 0.68rem;
       }
@@ -2349,16 +2494,20 @@
         grid-template-columns: repeat(2, 1fr) !important;
         gap: 8px;
       }
+
       .skills-block .skill-box:last-child {
         grid-column: span 2;
       }
+
       .skill-box {
         padding: 12px 10px;
       }
+
       .skill-inner h4 {
         font-size: 0.82rem;
         margin-bottom: 6px;
       }
+
       .skill-pills .tag {
         font-size: 0.65rem;
         padding: 2px 6px;
@@ -2369,15 +2518,19 @@
         grid-template-columns: repeat(2, 1fr) !important;
         gap: 6px;
       }
+
       .tool-card {
         padding: 10px 8px;
       }
+
       .tool-icon {
         font-size: 1.1rem;
       }
+
       .tool-name {
         font-size: 0.75rem;
       }
+
       .tool-cat {
         font-size: 0.65rem;
       }
@@ -2385,21 +2538,508 @@
       .thesis-highlights {
         grid-template-columns: 1fr;
       }
+
       .timeline-row {
         grid-template-columns: 1fr;
         gap: 6px;
       }
+
       .contact-buttons-wrap {
         flex-direction: column;
         width: 100%;
       }
+
       .contact-buttons-wrap .btn {
         width: 100%;
         justify-content: center;
       }
     }
+    /* ==========================================================================
+       BENTO 2-COLUMN PORTFOLIO UI OVERRIDES (PRESERVES ALL CONTENT & FEATURES)
+       ========================================================================== */
+    :root {
+      --bento-orange-start: #ff8a00;
+      --bento-orange-end: #ea380b;
+      --bento-orange-grad: linear-gradient(135deg, #ff8a00 0%, #ea380b 100%);
+      --bento-peach: rgba(255, 138, 0, 0.14);
+      --bento-ice: rgba(59, 130, 246, 0.08);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f2f5f9;
+      --bg-subtle: #eef2f7;
+      --card-bg: #ffffff;
+      --card-hover: #ffffff;
+      --border: rgba(15, 23, 42, 0.08);
+      --border-subtle: rgba(15, 23, 42, 0.05);
+      --accent: #ea580c;
+      --accent-soft: rgba(234, 88, 12, 0.1);
+      --accent-border: rgba(234, 88, 12, 0.25);
+      --accent-text: #ea580c;
+      --bento-peach: #ffebd2;
+      --bento-ice: #eef2f7;
+    }
+
+    body {
+      background: var(--bg) !important;
+      background-image: none !important;
+    }
+
+    .ambient-glow-1, .ambient-glow-2 {
+      display: none !important;
+    }
+
+    /* Minimal Topbar */
+    .bento-topbar {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 22px 24px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .bento-brand {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      text-decoration: none;
+      color: var(--text);
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .bento-brand-accent {
+      background: var(--bento-orange-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-style: italic;
+    }
+
+    .bento-topbar .theme-toggle-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 1.05rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .bento-topbar .theme-toggle-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(234, 88, 12, 0.16);
+    }
+
+    /* Main 2-Column Bento Shell */
+    .bento-wrapper {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 12px 24px 48px;
+    }
+
+    .bento-nav-row {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 28px;
+      margin-bottom: 18px;
+      align-items: end;
+    }
+
+    .bento-pill-nav {
+      grid-column: 2;
+      justify-self: end;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 8px 12px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+      position: sticky;
+      top: 12px;
+      z-index: 90;
+    }
+
+    .bento-nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      min-width: 72px;
+      height: 62px;
+      padding: 6px 10px;
+      border-radius: 14px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.72rem;
+      font-weight: 600;
+      transition: all 0.22s ease;
+      border: 1px solid transparent;
+    }
+
+    .bento-nav-item i {
+      font-size: 1rem;
+    }
+
+    .bento-nav-item:hover {
+      color: var(--text);
+      transform: translateY(-2px);
+      border-color: var(--border);
+    }
+
+    .bento-nav-item.active {
+      background: var(--bento-orange-grad);
+      color: #ffffff !important;
+      box-shadow: 0 8px 18px rgba(234, 56, 11, 0.28);
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    /* Left Sticky Profile Sidebar */
+    .bento-sidebar-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px 20px 22px;
+      margin-top: 66px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      position: sticky;
+      top: 24px;
+      text-align: center;
+    }
+
+    .bento-avatar-wrap {
+      width: 154px;
+      height: 154px;
+      margin: -94px auto 14px;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 4px solid var(--card-bg);
+      box-shadow: 0 14px 28px rgba(15, 23, 42, 0.14);
+      background: #e2e8f0;
+    }
+
+    .bento-avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .bento-sidebar-name {
+      font-size: 1.28rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 6px;
+      line-height: 1.25;
+    }
+
+    .bento-sidebar-role {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--text-muted);
+      line-height: 1.45;
+      margin-bottom: 14px;
+    }
+
+    .bento-social-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .bento-social-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-subtle);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .bento-social-btn:hover {
+      background: var(--bento-orange-grad);
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(234, 56, 11, 0.24);
+    }
+
+    .bento-contact-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 14px 14px 16px;
+      text-align: left;
+    }
+
+    .bento-contact-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 4px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .bento-contact-row:last-of-type {
+      border-bottom: none;
+      margin-bottom: 12px;
+    }
+
+    .bento-contact-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--card-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-text);
+      font-size: 0.92rem;
+      flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    .bento-contact-meta {
+      min-width: 0;
+    }
+
+    .bento-contact-label {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--text-subtle);
+      font-weight: 600;
+    }
+
+    .bento-contact-val {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text);
+      word-break: break-all;
+      text-decoration: none;
+    }
+
+    .bento-cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 11px 16px;
+      border-radius: 999px;
+      background: var(--bento-orange-grad);
+      color: #ffffff !important;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(234, 56, 11, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .bento-cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(234, 56, 11, 0.35);
+    }
+
+    /* Right Main Content Card */
+    .bento-main-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 34px 36px;
+      box-shadow: 0 10px 32px rgba(15, 23, 42, 0.05);
+      min-width: 0;
+    }
+
+    .bento-main-card .container {
+      max-width: 100%;
+      padding: 0;
+    }
+
+    .bento-main-card .hero-section {
+      padding-top: 0;
+      padding-bottom: 24px;
+    }
+
+    .bento-main-card .hero-grid {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .bento-main-card .hero-avatar-card {
+      display: none;
+    }
+
+    .bento-heading-line {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+
+    .bento-heading-line h1,
+    .bento-heading-line h2 {
+      font-size: 1.85rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin: 0;
+      white-space: nowrap;
+    }
+
+    .bento-heading-line::after {
+      content: "";
+      height: 3px;
+      flex: 1;
+      max-width: 240px;
+      border-radius: 99px;
+      background: var(--bento-orange-grad);
+    }
+
+    /* Alternating Warm Peach & Cool Ice-Blue Cards (Reference "What I do!" Look) */
+    .bento-main-card .value-prop-strip {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .bento-main-card .value-card {
+      border-radius: 16px;
+      padding: 20px;
+      border: 1px solid var(--border-subtle);
+      box-shadow: none;
+    }
+
+    .bento-main-card .value-card:nth-child(1),
+    .bento-main-card .value-card:nth-child(4) {
+      background: var(--bento-peach);
+    }
+
+    .bento-main-card .value-card:nth-child(2),
+    .bento-main-card .value-card:nth-child(3) {
+      background: var(--bento-ice);
+    }
+
+    .bento-main-card .value-card-icon {
+      color: var(--accent-text);
+      background: var(--card-bg);
+    }
+
+    .bento-main-card .vision-grid {
+      gap: 16px;
+    }
+
+    .bento-main-card .vision-card:first-child {
+      background: var(--bento-peach);
+    }
+
+    .bento-main-card .vision-card:last-child {
+      background: var(--bento-ice);
+    }
+
+    /* Orange-Red Active Filter & Primary Buttons */
+    .bento-main-card .filter-btn.active {
+      background: var(--bento-orange-grad);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(234, 56, 11, 0.25);
+    }
+
+    .bento-main-card .btn-primary {
+      background: var(--bento-orange-grad);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(234, 56, 11, 0.25);
+    }
+
+    .bento-main-card .btn-primary:hover {
+      box-shadow: 0 10px 22px rgba(234, 56, 11, 0.35);
+    }
+
+    .bento-main-card .section-tag {
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      border-color: var(--accent-border);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .bento-nav-row,
+      .bento-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .bento-pill-nav {
+        grid-column: 1;
+        justify-self: stretch;
+        overflow-x: auto;
+        justify-content: flex-start;
+        position: static;
+      }
+
+      .bento-sidebar-card {
+        position: static;
+        margin-top: 70px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .bento-topbar {
+        padding: 16px 16px 8px;
+      }
+
+      .bento-wrapper {
+        padding: 8px 14px 36px;
+      }
+
+      .bento-main-card {
+        padding: 22px 18px;
+        border-radius: 18px;
+      }
+
+      .bento-main-card .value-prop-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .bento-nav-item {
+        min-width: 64px;
+        height: 56px;
+        font-size: 0.68rem;
+      }
+
+      .bento-heading-line h1,
+      .bento-heading-line h2 {
+        font-size: 1.45rem;
+      }
+    }
   </style>
 </head>
+
 <body>
 
   <!-- Scroll Progress Indicator -->
@@ -2409,47 +3049,108 @@
   <div class="ambient-glow-1"></div>
   <div class="ambient-glow-2"></div>
 
-  <!-- NAVIGASI UTAMA DENGAN RGB AURA & POLISHED NAV -->
-  <header class="site-header" id="siteHeader">
-    <div class="container nav-inner">
-      <a href="#" class="brand">
-        <div class="brand-avatar-rgb">
-          <img src="assets/adli.jpeg" alt="Adli Zain Pribadi" onerror="this.src='https://avatars.githubusercontent.com/u/187979644?v=4'">
-        </div>
-        <div class="brand-info">
-          <span class="brand-name">Adli Zain Pribadi</span>
-          <span class="brand-role"><span class="rgb-status-dot"></span>Junior Web Developer &bull; S.Kom.</span>
-        </div>
-      </a>
-
-      <ul class="nav-links">
-        <li><a href="#value-prop">Nilai Unggul</a></li>
-        <li><a href="#vision">Visi &amp; Misi</a></li>
-        <li><a href="#projects">Portofolio</a></li>
-        <li><a href="#thesis">Skripsi &amp; Riset</a></li>
-        <li><a href="#experience">Pengalaman</a></li>
-        <li><a href="#skills">CV &amp; Keahlian</a></li>
-        <li><a href="#certifications">Sertifikasi</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Tema (Light / Dark)" title="Ganti Tema (Light / Dark)">
-          <i class="fa-solid fa-sun icon-sun"></i>
-          <i class="fa-solid fa-moon icon-moon"></i>
-        </button>
-        <a href="mailto:adlizainpribadi65@gmail.com" class="btn-rgb-glow">
-          <span class="btn-rgb-content">
-            <i class="fa-solid fa-paper-plane"></i> Rekrut / Hubungi
-          </span>
-        </a>
-      </div>
-    </div>
+  <!-- TOPBAR & FLOATING BENTO NAVIGATION -->
+  <header class="bento-topbar" id="siteHeader">
+    <a href="#" class="bento-brand">
+      <span>Adli</span><span class="bento-brand-accent">Zain</span>
+    </a>
+    <button id="themeToggle" class="theme-toggle-btn" aria-label="Ganti Tema (Light / Dark)" title="Ganti Tema (Light / Dark)">
+      <i class="fa-solid fa-sun icon-sun"></i>
+      <i class="fa-solid fa-moon icon-moon"></i>
+    </button>
   </header>
 
-  <main class="container">
-    
+  <div class="bento-wrapper">
+    <div class="bento-nav-row">
+      <nav class="bento-pill-nav" aria-label="Navigasi Utama">
+        <a href="#about" class="bento-nav-item active" data-nav="about">
+          <i class="fa-solid fa-house"></i>
+          <span>Home</span>
+        </a>
+        <a href="#projects" class="bento-nav-item" data-nav="projects">
+          <i class="fa-solid fa-briefcase"></i>
+          <span>Portofolio</span>
+        </a>
+        <a href="#thesis" class="bento-nav-item" data-nav="thesis">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>Skripsi</span>
+        </a>
+        <a href="#experience" class="bento-nav-item" data-nav="experience">
+          <i class="fa-solid fa-laptop-code"></i>
+          <span>Pengalaman</span>
+        </a>
+        <a href="#skills" class="bento-nav-item" data-nav="skills">
+          <i class="fa-solid fa-file-lines"></i>
+          <span>CV &amp; Skill</span>
+        </a>
+        <a href="#contact" class="bento-nav-item" data-nav="contact">
+          <i class="fa-solid fa-address-book"></i>
+          <span>Kontak</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="bento-grid">
+      <!-- LEFT STICKY PROFILE SIDEBAR CARD -->
+      <aside class="bento-sidebar-card">
+        <div class="bento-avatar-wrap">
+          <img src="assets/adli.jpeg" alt="Adli Zain Pribadi"
+            onerror="this.src='https://avatars.githubusercontent.com/u/187979644?v=4'">
+        </div>
+        <h2 class="bento-sidebar-name">Adli Zain Pribadi, S.Kom.</h2>
+        <div class="bento-sidebar-role">JUNIOR WEB DEVELOPER | SOFTWARE DEVELOPER | IT SOLUTIONS</div>
+
+        <div class="bento-social-row">
+          <a href="https://github.com/adlizainpribadi65-alt" target="_blank" rel="noopener noreferrer" class="bento-social-btn" title="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/adlizain" target="_blank" rel="noopener noreferrer" class="bento-social-btn" title="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://wa.me/62882023286263" target="_blank" rel="noopener noreferrer" class="bento-social-btn" title="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="mailto:adlizainpribadi65@gmail.com" class="bento-social-btn" title="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+
+        <div class="bento-contact-box">
+          <div class="bento-contact-row">
+            <div class="bento-contact-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <div class="bento-contact-meta">
+              <span class="bento-contact-label">WhatsApp / Phone</span>
+              <a href="https://wa.me/62882023286263" target="_blank" rel="noopener noreferrer" class="bento-contact-val">0882-0232-86263</a>
+            </div>
+          </div>
+          <div class="bento-contact-row">
+            <div class="bento-contact-icon"><i class="fa-regular fa-envelope"></i></div>
+            <div class="bento-contact-meta">
+              <span class="bento-contact-label">Email</span>
+              <a href="mailto:adlizainpribadi65@gmail.com" class="bento-contact-val">adlizainpribadi65@gmail.com</a>
+            </div>
+          </div>
+          <div class="bento-contact-row">
+            <div class="bento-contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="bento-contact-meta">
+              <span class="bento-contact-label">Location</span>
+              <span class="bento-contact-val">Baleendah, Kab. Bandung</span>
+            </div>
+          </div>
+          <a href="cv.html" class="bento-cta-btn">
+            <i class="fa-solid fa-download"></i> Lihat / Unduh CV
+          </a>
+        </div>
+      </aside>
+
+      <!-- RIGHT MAIN CONTENT CARD -->
+      <main class="bento-main-card" id="about">
+
     <!-- HERO SECTION -->
     <div class="hero-section">
+      <div class="bento-heading-line">
+        <h1>ABOUT ME</h1>
+      </div>
       <div class="hero-grid">
         <div>
           <div class="status-badge">
@@ -2457,9 +3158,7 @@
             <span>Terbuka untuk Peluang Kerja (Full-Time, Kontrak, Onsite &amp; Hybrid)</span>
           </div>
 
-          <h1 class="hero-name">Adli Zain Pribadi, S.Kom.</h1>
-          <div class="hero-title" style="flex-direction: column; align-items: flex-start; gap: 6px;">
-            <span style="font-size: 0.95rem; font-weight: 700; letter-spacing: 0.04em; color: var(--text-main);">JUNIOR WEB DEVELOPER | SOFTWARE DEVELOPER | IT SOLUTIONS</span>
+          <div class="hero-title" style="flex-direction: column; align-items: flex-start; gap: 6px; margin-bottom: 14px;">
             <div style="display: flex; align-items: center; gap: 6px; font-size: 1rem;">
               <span class="typewriter-text" id="typewriter"></span><span class="typewriter-cursor">_</span>
             </div>
@@ -2467,10 +3166,16 @@
 
           <div class="hero-bio">
             <p>
-              Lulusan <strong>S1 Teknik Informatika Universitas Bale Bandung</strong> dengan minat dan keahlian dalam pengembangan aplikasi web, sistem informasi, serta otomasi proses administrasi. Memiliki pengalaman mengembangkan berbagai solusi digital, meliputi aplikasi Point of Sale (POS), sistem Helpdesk &amp; Ticketing, E-Commerce, sistem inventori, dan Sistem Pendukung Keputusan (SPK).
+              Lulusan <strong>S1 Teknik Informatika Universitas Bale Bandung</strong> dengan minat dan keahlian dalam
+              pengembangan aplikasi web, sistem informasi, serta otomasi proses administrasi. Memiliki pengalaman
+              mengembangkan berbagai solusi digital, meliputi aplikasi Point of Sale (POS), sistem Helpdesk &amp;
+              Ticketing, E-Commerce, sistem inventori, dan Sistem Pendukung Keputusan (SPK).
             </p>
             <p>
-              Menguasai <strong>PHP, Python, JavaScript, MySQL, SQLite</strong>, serta teknologi pengembangan web modern. Terbiasa melakukan analisis kebutuhan, perancangan UI/UX, pengembangan database, implementasi sistem, hingga deployment aplikasi. Memiliki kemampuan problem solving, debugging, dan adaptasi terhadap kebutuhan teknologi bisnis.
+              Menguasai <strong>PHP, Python, JavaScript, MySQL, SQLite</strong>, serta teknologi pengembangan web
+              modern. Terbiasa melakukan analisis kebutuhan, perancangan UI/UX, pengembangan database, implementasi
+              sistem, hingga deployment aplikasi. Memiliki kemampuan problem solving, debugging, dan adaptasi terhadap
+              kebutuhan teknologi bisnis.
             </p>
           </div>
 
@@ -2478,23 +3183,27 @@
             <a href="mailto:adlizainpribadi65@gmail.com" class="btn btn-primary">
               <i class="fa-solid fa-envelope"></i> Kirim Penawaran Kerja
             </a>
-            <a href="https://wa.me/62882023286263" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" title="Hubungi via WhatsApp">
+            <a href="https://wa.me/62882023286263" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"
+              title="Hubungi via WhatsApp">
               <i class="fa-brands fa-whatsapp" style="color: #10b981;"></i> WhatsApp (0882-0232-86263)
             </a>
             <button class="btn btn-secondary" onclick="copyEmail()">
               <i class="fa-regular fa-copy"></i> Salin Email
             </button>
-            <a href="https://github.com/adlizainpribadi65-alt" target="_blank" rel="noopener noreferrer" class="social-btn" title="Kunjungi Profil GitHub">
+            <a href="https://github.com/adlizainpribadi65-alt" target="_blank" rel="noopener noreferrer"
+              class="social-btn" title="Kunjungi Profil GitHub">
               <i class="fa-brands fa-github"></i>
             </a>
-            <a href="https://linkedin.com/in/adlizain" target="_blank" rel="noopener noreferrer" class="social-btn" title="Kunjungi Profil LinkedIn">
+            <a href="https://linkedin.com/in/adlizain" target="_blank" rel="noopener noreferrer" class="social-btn"
+              title="Kunjungi Profil LinkedIn">
               <i class="fa-brands fa-linkedin-in"></i>
             </a>
           </div>
         </div>
 
         <div class="hero-avatar-card spotlight-card">
-          <img src="assets/adli.jpeg" alt="Adli Zain Pribadi" onerror="this.src='https://avatars.githubusercontent.com/u/187979644?v=4'">
+          <img src="assets/adli.jpeg" alt="Adli Zain Pribadi"
+            onerror="this.src='https://avatars.githubusercontent.com/u/187979644?v=4'">
           <div class="avatar-meta">Adli Zain Pribadi, S.Kom.</div>
           <div class="avatar-sub">Teknik Informatika &bull; UNIBBA</div>
         </div>
@@ -2505,22 +3214,26 @@
         <div class="value-card">
           <div class="value-card-icon"><i class="fa-solid fa-bolt"></i></div>
           <div class="value-card-title">Solusi Langsung Pakai</div>
-          <div class="value-card-desc">Fokus pada sistem yang menyelesaikan masalah nyata: otomatisasi laporan, absensi digital, dan efisiensi alur kerja tim.</div>
+          <div class="value-card-desc">Fokus pada sistem yang menyelesaikan masalah nyata: otomatisasi laporan, absensi
+            digital, dan efisiensi alur kerja tim.</div>
         </div>
         <div class="value-card">
           <div class="value-card-icon"><i class="fa-solid fa-brain"></i></div>
           <div class="value-card-title">Cepat Beradaptasi</div>
-          <div class="value-card-desc">Terbiasa mempelajari teknologi, standar kode industri, dan alur operasional bisnis baru dalam waktu singkat.</div>
+          <div class="value-card-desc">Terbiasa mempelajari teknologi, standar kode industri, dan alur operasional
+            bisnis baru dalam waktu singkat.</div>
         </div>
         <div class="value-card">
           <div class="value-card-icon"><i class="fa-solid fa-chart-line"></i></div>
           <div class="value-card-title">Ketelitian Berbasis Data</div>
-          <div class="value-card-desc">Pengalaman riset SPK dan Quality Control (QC) melatih kebiasaan validasi data yang akurat dan minim eror.</div>
+          <div class="value-card-desc">Pengalaman riset SPK dan Quality Control (QC) melatih kebiasaan validasi data
+            yang akurat dan minim eror.</div>
         </div>
         <div class="value-card">
           <div class="value-card-icon"><i class="fa-solid fa-handshake"></i></div>
           <div class="value-card-title">Komitmen &amp; Kerja Tim</div>
-          <div class="value-card-desc">Menjunjung tinggi profesionalisme, kedisiplinan tenggat waktu, serta komunikasi terbuka dalam lingkungan kerja.</div>
+          <div class="value-card-desc">Menjunjung tinggi profesionalisme, kedisiplinan tenggat waktu, serta komunikasi
+            terbuka dalam lingkungan kerja.</div>
         </div>
       </div>
 
@@ -2567,15 +3280,16 @@
         </div>
         <div class="terminal-body" id="termOutput">
           <div class="term-line">
-            <span class="term-prompt">➜</span> 
-            <span class="term-path">~/profil</span> 
+            <span class="term-prompt">➜</span>
+            <span class="term-path">~/profil</span>
             <span class="term-command" id="termExecCmd">./ringkasan.sh --perusahaan</span>
           </div>
           <div class="term-output" id="termExecResult">
             [Kandidat]: "Adli Zain Pribadi, S.Kom."<br>
             [Pendidikan]: "S1 Teknik Informatika - Universitas Bale Bandung (Lulus 2026)"<br>
             [Nilai Tambah]: "Mampu membangun aplikasi web operasional & otomasi pelaporan Excel mandiri"<br>
-            [Status Rekrutmen]: "Siap bergabung segera untuk posisi Junior Web Developer / Software Developer / IT Solutions"
+            [Status Rekrutmen]: "Siap bergabung segera untuk posisi Junior Web Developer / Software Developer / IT
+            Solutions"
           </div>
         </div>
       </div>
@@ -2587,7 +3301,8 @@
       <div class="section-head">
         <span class="section-tag">Prinsip Kerja &amp; Kontribusi</span>
         <h2 class="section-title">Visi &amp; Misi Profesional</h2>
-        <p class="section-desc">Pedoman fundamental dalam bekerja: integritas, pengembangan kapabilitas berkelanjutan, dan dedikasi penuh untuk mencapai target perusahaan.</p>
+        <p class="section-desc">Pedoman fundamental dalam bekerja: integritas, pengembangan kapabilitas berkelanjutan,
+          dan dedikasi penuh untuk mencapai target perusahaan.</p>
       </div>
 
       <div class="vision-grid">
@@ -2603,10 +3318,13 @@
             </div>
           </div>
           <div class="vision-body">
-            &ldquo;Menjadi pribadi yang profesional dan kompeten, terus belajar, mengembangkan kemampuan, serta memberikan kontribusi positif bagi perusahaan.&rdquo;
+            &ldquo;Menjadi pribadi yang profesional dan kompeten, terus belajar, mengembangkan kemampuan, serta
+            memberikan kontribusi positif bagi perusahaan.&rdquo;
           </div>
           <p class="vision-commitment">
-            <strong>Implementasi bagi Perusahaan:</strong> Selalu proaktif mencari cara kerja yang lebih efisien, tanggap terhadap arahan manajemen, dan mengutamakan kualitas dalam setiap kode maupun tugas yang dipercayakan.
+            <strong>Implementasi bagi Perusahaan:</strong> Selalu proaktif mencari cara kerja yang lebih efisien,
+            tanggap terhadap arahan manajemen, dan mengutamakan kualitas dalam setiap kode maupun tugas yang
+            dipercayakan.
           </p>
         </div>
 
@@ -2622,10 +3340,12 @@
             </div>
           </div>
           <div class="vision-body">
-            &ldquo;Meningkatkan kompetensi, menjaga profesionalisme, membangun kerja sama, serta memberikan kontribusi terbaik bagi perusahaan.&rdquo;
+            &ldquo;Meningkatkan kompetensi, menjaga profesionalisme, membangun kerja sama, serta memberikan kontribusi
+            terbaik bagi perusahaan.&rdquo;
           </div>
           <p class="vision-commitment">
-            <strong>Implementasi bagi Perusahaan:</strong> Membina komunikasi yang sehat dengan rekan kerja, disiplin memenuhi tenggat waktu proyek, dan senantiasa menjaga kerahasiaan serta etika bisnis perusahaan.
+            <strong>Implementasi bagi Perusahaan:</strong> Membina komunikasi yang sehat dengan rekan kerja, disiplin
+            memenuhi tenggat waktu proyek, dan senantiasa menjaga kerahasiaan serta etika bisnis perusahaan.
           </p>
         </div>
       </div>
@@ -2636,7 +3356,8 @@
       <div class="section-head">
         <span class="section-tag"><i class="fa-solid fa-diagram-project"></i> System Architecture Pipeline</span>
         <h2 class="section-title">Alur Rekayasa &amp; Arsitektur Sistem</h2>
-        <p class="section-desc">Setiap aplikasi dibangun dengan standar arsitektur modern yang terstruktur dari antarmuka pengguna hingga otomatisasi data dan deployment produksi.</p>
+        <p class="section-desc">Setiap aplikasi dibangun dengan standar arsitektur modern yang terstruktur dari
+          antarmuka pengguna hingga otomatisasi data dan deployment produksi.</p>
       </div>
 
       <div class="pipeline-wrapper">
@@ -2662,7 +3383,8 @@
               <span class="pipe-step">NODE 01</span>
             </div>
             <div class="pipe-title">Frontend &amp; Client UI</div>
-            <div class="pipe-desc">Antarmuka SPA responsif, ringan, dan interaktif dengan state management sisi klien.</div>
+            <div class="pipe-desc">Antarmuka SPA responsif, ringan, dan interaktif dengan state management sisi klien.
+            </div>
             <div class="pipe-tech"><i class="fa-solid fa-circle-nodes"></i> JS ES6+ &bull; React &bull; CSS3</div>
           </div>
 
@@ -2672,7 +3394,8 @@
               <span class="pipe-step">NODE 02</span>
             </div>
             <div class="pipe-title">API &amp; Logic Engine</div>
-            <div class="pipe-desc">Pemrosesan logika bisnis, autentikasi PBKDF2, proteksi CSRF, dan kalkulasi SPK AHP-SAW.</div>
+            <div class="pipe-desc">Pemrosesan logika bisnis, autentikasi PBKDF2, proteksi CSRF, dan kalkulasi SPK
+              AHP-SAW.</div>
             <div class="pipe-tech"><i class="fa-solid fa-circle-nodes"></i> Python &bull; PHP &bull; REST API</div>
           </div>
 
@@ -2682,7 +3405,8 @@
               <span class="pipe-step">NODE 03</span>
             </div>
             <div class="pipe-title">Database &amp; Otomasi</div>
-            <div class="pipe-desc">Struktur basis data relasional terindeks serta generator ekspor Excel/PDF otomatis.</div>
+            <div class="pipe-desc">Struktur basis data relasional terindeks serta generator ekspor Excel/PDF otomatis.
+            </div>
             <div class="pipe-tech"><i class="fa-solid fa-circle-nodes"></i> SQLite &bull; MySQL &bull; SheetJS</div>
           </div>
 
@@ -2692,7 +3416,8 @@
               <span class="pipe-step">NODE 04</span>
             </div>
             <div class="pipe-title">Production &amp; Deploy</div>
-            <div class="pipe-desc">Pengujian performa, version control Git, dan deployment live siap pakai oleh tim perusahaan.</div>
+            <div class="pipe-desc">Pengujian performa, version control Git, dan deployment live siap pakai oleh tim
+              perusahaan.</div>
             <div class="pipe-tech"><i class="fa-solid fa-circle-nodes"></i> Git &bull; GitHub Pages &bull; CI</div>
           </div>
         </div>
@@ -2723,7 +3448,8 @@
       <div class="section-head">
         <span class="section-tag">100% Dapat Di-Demo Langsung</span>
         <h2 class="section-title">Proyek Pilihan &amp; Live Demo</h2>
-        <p class="section-desc">Seluruh 7 proyek unggulan di bawah ini telah di-deploy secara publik dan dapat Anda uji coba tampilan serta alur fiturnya secara langsung melalui tombol Live Demo.</p>
+        <p class="section-desc">Seluruh 7 proyek unggulan di bawah ini telah di-deploy secara publik dan dapat Anda uji
+          coba tampilan serta alur fiturnya secara langsung melalui tombol Live Demo.</p>
       </div>
 
       <!-- Filter Kategori Proyek -->
@@ -2735,38 +3461,45 @@
       </div>
 
       <div class="projects-grid" id="projectsContainer">
-        
+
         <!-- Proyek 1: Admin MBG -->
         <div class="project-card spotlight-card" data-category="web data">
           <div class="project-top">
             <div class="project-header-row">
               <span class="project-category"><i class="fa-solid fa-utensils"></i> Aplikasi Operasional &amp; SDM</span>
-              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live Demo</span>
+              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live
+                Demo</span>
             </div>
             <div class="project-title-wrapper">
-              <div class="project-icon-box" style="background: rgba(16, 185, 129, 0.12); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.25);">
+              <div class="project-icon-box"
+                style="background: rgba(16, 185, 129, 0.12); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.25);">
                 <i class="fa-solid fa-bowl-food"></i>
               </div>
               <h3 class="project-name">Admin MBG (Makan Bergizi Gratis)</h3>
             </div>
             <p class="project-summary">
-              Portal administrasi operasional katering berskala besar. Mengelola absensi harian tenaga kerja, penjadwalan rotasi shift, dan generator surat perjanjian kerja otomatis.
+              Portal administrasi operasional katering berskala besar. Mengelola absensi harian tenaga kerja,
+              penjadwalan rotasi shift, dan generator surat perjanjian kerja otomatis.
             </p>
             <div class="project-impact">
-              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Memangkas waktu rekap data hingga 90% dengan 10 modul ekspor format Excel (.xlsx) otomatis via SheetJS.
+              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Memangkas waktu rekap data hingga
+              90% dengan 10 modul ekspor format Excel (.xlsx) otomatis via SheetJS.
             </div>
             <div class="project-tags">
               <span class="tag"><i class="fa-brands fa-js" style="color: #f7df1e;"></i> JavaScript</span>
-              <span class="tag"><i class="fa-solid fa-file-excel" style="color: #22c55e;"></i> SheetJS (Excel Engine)</span>
+              <span class="tag"><i class="fa-solid fa-file-excel" style="color: #22c55e;"></i> SheetJS (Excel
+                Engine)</span>
               <span class="tag"><i class="fa-solid fa-chart-pie" style="color: #38bdf8;"></i> Chart.js</span>
               <span class="tag"><i class="fa-solid fa-users-gear" style="color: #a855f7;"></i> Operasional HR</span>
             </div>
           </div>
           <div class="project-links">
-            <a href="https://adlizainpribadi65-alt.github.io/Aplikasi-Admin-MBG/" target="_blank" rel="noopener noreferrer" class="proj-link live">
+            <a href="https://adlizainpribadi65-alt.github.io/Aplikasi-Admin-MBG/" target="_blank"
+              rel="noopener noreferrer" class="proj-link live">
               <i class="fa-solid fa-arrow-up-right-from-square"></i> Coba Demo Langsung
             </a>
-            <a href="https://github.com/adlizainpribadi65-alt/Aplikasi-Admin-MBG" target="_blank" rel="noopener noreferrer" class="proj-link">
+            <a href="https://github.com/adlizainpribadi65-alt/Aplikasi-Admin-MBG" target="_blank"
+              rel="noopener noreferrer" class="proj-link">
               <i class="fa-brands fa-github"></i> Source Code
             </a>
           </div>
@@ -2777,19 +3510,23 @@
           <div class="project-top">
             <div class="project-header-row">
               <span class="project-category"><i class="fa-solid fa-user-clock"></i> Sistem Presensi Internal</span>
-              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live Demo</span>
+              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live
+                Demo</span>
             </div>
             <div class="project-title-wrapper">
-              <div class="project-icon-box" style="background: rgba(59, 130, 246, 0.12); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.25);">
+              <div class="project-icon-box"
+                style="background: rgba(59, 130, 246, 0.12); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.25);">
                 <i class="fa-solid fa-fingerprint"></i>
               </div>
               <h3 class="project-name">Sistem Absensi Pegawai v2</h3>
             </div>
             <p class="project-summary">
-              Aplikasi presensi kehadiran pegawai berbasis web yang ringan dan responsif. Mendukung pencarian data instan di sisi klien, filter status kehadiran per divisi, dan rekap log audit otomatis.
+              Aplikasi presensi kehadiran pegawai berbasis web yang ringan dan responsif. Mendukung pencarian data
+              instan di sisi klien, filter status kehadiran per divisi, dan rekap log audit otomatis.
             </p>
             <div class="project-impact">
-              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Menghilangkan proses pencatatan kehadiran manual di kertas, mempermudah tim HR memantau kedisiplinan secara real-time.
+              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Menghilangkan proses pencatatan
+              kehadiran manual di kertas, mempermudah tim HR memantau kedisiplinan secara real-time.
             </div>
             <div class="project-tags">
               <span class="tag"><i class="fa-brands fa-js" style="color: #f7df1e;"></i> JavaScript</span>
@@ -2799,10 +3536,12 @@
             </div>
           </div>
           <div class="project-links">
-            <a href="https://adlizainpribadi65-alt.github.io/sistem-absensi-v2/" target="_blank" rel="noopener noreferrer" class="proj-link live">
+            <a href="https://adlizainpribadi65-alt.github.io/sistem-absensi-v2/" target="_blank"
+              rel="noopener noreferrer" class="proj-link live">
               <i class="fa-solid fa-arrow-up-right-from-square"></i> Coba Demo Langsung
             </a>
-            <a href="https://github.com/adlizainpribadi65-alt/sistem-absensi-v2" target="_blank" rel="noopener noreferrer" class="proj-link">
+            <a href="https://github.com/adlizainpribadi65-alt/sistem-absensi-v2" target="_blank"
+              rel="noopener noreferrer" class="proj-link">
               <i class="fa-brands fa-github"></i> Source Code
             </a>
           </div>
@@ -2812,34 +3551,43 @@
         <div class="project-card spotlight-card" data-category="spk data">
           <div class="project-top">
             <div class="project-header-row">
-              <span class="project-category"><i class="fa-solid fa-scale-balanced"></i> Sistem Pendukung Keputusan (Riset)</span>
-              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live Demo</span>
+              <span class="project-category"><i class="fa-solid fa-scale-balanced"></i> Sistem Pendukung Keputusan
+                (Riset)</span>
+              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live
+                Demo</span>
             </div>
             <div class="project-title-wrapper">
-              <div class="project-icon-box" style="background: rgba(245, 158, 11, 0.12); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.25);">
+              <div class="project-icon-box"
+                style="background: rgba(245, 158, 11, 0.12); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.25);">
                 <i class="fa-solid fa-shoe-prints"></i>
               </div>
               <h3 class="project-name">SPK Karyawan AHP-SAW Reegiolla</h3>
             </div>
             <p class="project-summary">
-              Sistem penilaian kinerja pegawai terintegrasi SOP kedisiplinan yang diimplementasikan pada Reegiolla The Shoes. Memadukan kalkulator matriks AHP (rasio konsistensi CR &lt; 0.1), normalisasi SAW step-by-step, CRUD karyawan &amp; kriteria, log presensi/produksi, dan cetak laporan resmi.
+              Sistem penilaian kinerja pegawai terintegrasi SOP kedisiplinan yang diimplementasikan pada Reegiolla The
+              Shoes. Memadukan kalkulator matriks AHP (rasio konsistensi CR &lt; 0.1), normalisasi SAW step-by-step,
+              CRUD karyawan &amp; kriteria, log presensi/produksi, dan cetak laporan resmi.
             </p>
             <div class="project-impact">
-              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Mengganti evaluasi berbasis firasat subjektif menjadi sistem penilaian adil, terukur, dan transparan bagi manajemen.
+              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Mengganti evaluasi berbasis
+              firasat subjektif menjadi sistem penilaian adil, terukur, dan transparan bagi manajemen.
             </div>
             <div class="project-tags">
               <span class="tag"><i class="fa-solid fa-trophy" style="color: #fbbf24;"></i> Full Interactive App</span>
               <span class="tag"><i class="fa-solid fa-scale-balanced" style="color: #60a5fa;"></i> Kalkulator AHP</span>
-              <span class="tag"><i class="fa-solid fa-calculator" style="color: #34d399;"></i> Matriks SAW (X-R-V)</span>
+              <span class="tag"><i class="fa-solid fa-calculator" style="color: #34d399;"></i> Matriks SAW
+                (X-R-V)</span>
               <span class="tag"><i class="fa-solid fa-chart-line" style="color: #a855f7;"></i> Bento Dark UI</span>
               <span class="tag"><i class="fa-solid fa-building" style="color: #f43f5e;"></i> Studi Kasus Industri</span>
             </div>
           </div>
           <div class="project-links">
-            <a href="https://adlizainpribadi65-alt.github.io/spk-karyawan-saw/" target="_blank" rel="noopener noreferrer" class="proj-link live">
+            <a href="https://adlizainpribadi65-alt.github.io/spk-karyawan-saw/" target="_blank"
+              rel="noopener noreferrer" class="proj-link live">
               <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka Live Demo SPK
             </a>
-            <a href="https://github.com/adlizainpribadi65-alt/spk-karyawan-saw" target="_blank" rel="noopener noreferrer" class="proj-link">
+            <a href="https://github.com/adlizainpribadi65-alt/spk-karyawan-saw" target="_blank"
+              rel="noopener noreferrer" class="proj-link">
               <i class="fa-brands fa-github"></i> Repository GitHub
             </a>
             <a href="#thesis" class="proj-link">
@@ -2853,33 +3601,40 @@
           <div class="project-top">
             <div class="project-header-row">
               <span class="project-category"><i class="fa-solid fa-gem"></i> Web Interaktif &amp; Proyek Klien</span>
-              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live Demo</span>
+              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live
+                Demo</span>
             </div>
             <div class="project-title-wrapper">
-              <div class="project-icon-box" style="background: rgba(244, 63, 94, 0.12); color: #fb7185; border: 1px solid rgba(244, 63, 94, 0.25);">
+              <div class="project-icon-box"
+                style="background: rgba(244, 63, 94, 0.12); color: #fb7185; border: 1px solid rgba(244, 63, 94, 0.25);">
                 <i class="fa-solid fa-envelope-open-text"></i>
               </div>
               <h3 class="project-name">Undangan Pernikahan Digital</h3>
             </div>
             <p class="project-summary">
-              Website undangan digital modern dan responsif untuk klien nyata. Dilengkapi animasi pembuka amplop mewah, konfirmasi kehadiran (RSVP), integrasi peta lokasi Google Maps, dan buku ucapan digital interaktif.
+              Website undangan digital modern dan responsif untuk klien nyata. Dilengkapi animasi pembuka amplop mewah,
+              konfirmasi kehadiran (RSVP), integrasi peta lokasi Google Maps, dan buku ucapan digital interaktif.
             </p>
             <div class="project-impact">
-              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Membuktikan pengalaman menangani proyek klien secara mandiri, desain mobile-first, dan interaktivitas JavaScript ramah pengguna.
+              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Membuktikan pengalaman menangani
+              proyek klien secara mandiri, desain mobile-first, dan interaktivitas JavaScript ramah pengguna.
             </div>
             <div class="project-tags">
               <span class="tag"><i class="fa-brands fa-html5" style="color: #e34f26;"></i> HTML5 &amp; CSS3</span>
               <span class="tag"><i class="fa-brands fa-js" style="color: #f7df1e;"></i> JavaScript</span>
-              <span class="tag"><i class="fa-solid fa-map-location-dot" style="color: #ea4335;"></i> Google Maps API</span>
+              <span class="tag"><i class="fa-solid fa-map-location-dot" style="color: #ea4335;"></i> Google Maps
+                API</span>
               <span class="tag"><i class="fa-solid fa-music" style="color: #ec4899;"></i> Audio Player</span>
               <span class="tag"><i class="fa-solid fa-user-check" style="color: #10b981;"></i> Proyek Klien</span>
             </div>
           </div>
           <div class="project-links">
-            <a href="https://adlizainpribadi65-alt.github.io/Undangan-Wedding-Putru-Regina-Rahmat/" target="_blank" rel="noopener noreferrer" class="proj-link live">
+            <a href="https://adlizainpribadi65-alt.github.io/Undangan-Wedding-Putru-Regina-Rahmat/" target="_blank"
+              rel="noopener noreferrer" class="proj-link live">
               <i class="fa-solid fa-arrow-up-right-from-square"></i> Coba Demo Langsung
             </a>
-            <a href="https://github.com/adlizainpribadi65-alt/Undangan-Wedding-Putru-Regina-Rahmat" target="_blank" rel="noopener noreferrer" class="proj-link">
+            <a href="https://github.com/adlizainpribadi65-alt/Undangan-Wedding-Putru-Regina-Rahmat" target="_blank"
+              rel="noopener noreferrer" class="proj-link">
               <i class="fa-brands fa-github"></i> Repository GitHub
             </a>
           </div>
@@ -2890,19 +3645,23 @@
           <div class="project-top">
             <div class="project-header-row">
               <span class="project-category"><i class="fa-solid fa-bag-shopping"></i> Full-Stack E-Commerce</span>
-              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live Demo</span>
+              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live
+                Demo</span>
             </div>
             <div class="project-title-wrapper">
-              <div class="project-icon-box" style="background: rgba(236, 72, 153, 0.12); color: #f472b6; border: 1px solid rgba(236, 72, 153, 0.25);">
+              <div class="project-icon-box"
+                style="background: rgba(236, 72, 153, 0.12); color: #f472b6; border: 1px solid rgba(236, 72, 153, 0.25);">
                 <i class="fa-solid fa-cart-shopping"></i>
               </div>
               <h3 class="project-name">A'dosy Shop — E-Commerce Full-Stack</h3>
             </div>
             <p class="project-summary">
-              Platform toko online full-stack modern berbasis Python + SQLite + Glassmorphism SPA. Dilengkapi katalog produk, keranjang slide drawer, 8 metode pembayaran, kode promo, dan dashboard admin CRUD lengkap.
+              Platform toko online full-stack modern berbasis Python + SQLite + Glassmorphism SPA. Dilengkapi katalog
+              produk, keranjang slide drawer, 8 metode pembayaran, kode promo, dan dashboard admin CRUD lengkap.
             </p>
             <div class="project-impact">
-              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Menghadirkan sistem transaksi ritel end-to-end dengan autentikasi PBKDF2, manajemen stok otomatis, dan laporan penjualan real-time.
+              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Menghadirkan sistem transaksi
+              ritel end-to-end dengan autentikasi PBKDF2, manajemen stok otomatis, dan laporan penjualan real-time.
             </div>
             <div class="project-tags">
               <span class="tag"><i class="fa-brands fa-python" style="color: #3776ab;"></i> Python HTTP Server</span>
@@ -2912,10 +3671,12 @@
             </div>
           </div>
           <div class="project-links">
-            <a href="https://adlizainpribadi65-alt.github.io/E-Comerce-Full-Stack/static/" target="_blank" rel="noopener noreferrer" class="proj-link live">
+            <a href="https://adlizainpribadi65-alt.github.io/E-Comerce-Full-Stack/static/" target="_blank"
+              rel="noopener noreferrer" class="proj-link live">
               <i class="fa-solid fa-arrow-up-right-from-square"></i> Coba Demo UI Langsung
             </a>
-            <a href="https://github.com/adlizainpribadi65-alt/E-Comerce-Full-Stack" target="_blank" rel="noopener noreferrer" class="proj-link">
+            <a href="https://github.com/adlizainpribadi65-alt/E-Comerce-Full-Stack" target="_blank"
+              rel="noopener noreferrer" class="proj-link">
               <i class="fa-brands fa-github"></i> Source Code Full-Stack
             </a>
           </div>
@@ -2925,33 +3686,42 @@
         <div class="project-card spotlight-card" data-category="web data">
           <div class="project-top">
             <div class="project-header-row">
-              <span class="project-category"><i class="fa-solid fa-headset"></i> Enterprise Helpdesk &amp; Ticketing</span>
-              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live Demo</span>
+              <span class="project-category"><i class="fa-solid fa-headset"></i> Enterprise Helpdesk &amp;
+                Ticketing</span>
+              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live
+                Demo</span>
             </div>
             <div class="project-title-wrapper">
-              <div class="project-icon-box" style="background: rgba(99, 102, 241, 0.12); color: #818cf8; border: 1px solid rgba(99, 102, 241, 0.25);">
+              <div class="project-icon-box"
+                style="background: rgba(99, 102, 241, 0.12); color: #818cf8; border: 1px solid rgba(99, 102, 241, 0.25);">
                 <i class="fa-solid fa-ticket"></i>
               </div>
               <h3 class="project-name">HelpDesk Pro — Enterprise Ticketing</h3>
             </div>
             <p class="project-summary">
-              Sistem manajemen tiket dukungan IT &amp; layanan pelanggan multi-role (Admin, Teknisi, Pengguna). Memiliki Kanban board drag-and-drop, dashboard KPI &amp; SLA, lampiran file, knowledge base, serta survei CSAT.
+              Sistem manajemen tiket dukungan IT &amp; layanan pelanggan multi-role (Admin, Teknisi, Pengguna). Memiliki
+              Kanban board drag-and-drop, dashboard KPI &amp; SLA, lampiran file, knowledge base, serta survei CSAT.
             </p>
             <div class="project-impact">
-              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Mempercepat penanganan kendala operasional dengan pelacakan SLA terukur, ekspor CSV, keamanan CSRF, dan rate limiting login.
+              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Mempercepat penanganan kendala
+              operasional dengan pelacakan SLA terukur, ekspor CSV, keamanan CSRF, dan rate limiting login.
             </div>
             <div class="project-tags">
               <span class="tag"><i class="fa-brands fa-python" style="color: #3776ab;"></i> Python Backend</span>
               <span class="tag"><i class="fa-solid fa-database" style="color: #38bdf8;"></i> SQLite</span>
-              <span class="tag"><i class="fa-solid fa-table-columns" style="color: #a855f7;"></i> Kanban &amp; KPI</span>
-              <span class="tag"><i class="fa-solid fa-shield-halved" style="color: #10b981;"></i> CSRF &amp; Multi-Role</span>
+              <span class="tag"><i class="fa-solid fa-table-columns" style="color: #a855f7;"></i> Kanban &amp;
+                KPI</span>
+              <span class="tag"><i class="fa-solid fa-shield-halved" style="color: #10b981;"></i> CSRF &amp;
+                Multi-Role</span>
             </div>
           </div>
           <div class="project-links">
-            <a href="https://adlizainpribadi65-alt.github.io/Helpdesk/static/" target="_blank" rel="noopener noreferrer" class="proj-link live">
+            <a href="https://adlizainpribadi65-alt.github.io/Helpdesk/static/" target="_blank" rel="noopener noreferrer"
+              class="proj-link live">
               <i class="fa-solid fa-arrow-up-right-from-square"></i> Coba Demo UI Langsung
             </a>
-            <a href="https://github.com/adlizainpribadi65-alt/Helpdesk" target="_blank" rel="noopener noreferrer" class="proj-link">
+            <a href="https://github.com/adlizainpribadi65-alt/Helpdesk" target="_blank" rel="noopener noreferrer"
+              class="proj-link">
               <i class="fa-brands fa-github"></i> Source Code Full-Stack
             </a>
           </div>
@@ -2962,32 +3732,40 @@
           <div class="project-top">
             <div class="project-header-row">
               <span class="project-category"><i class="fa-solid fa-shop"></i> Point of Sale (POS) &amp; Pembukuan</span>
-              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live Demo</span>
+              <span class="project-badge-live"><i class="fa-solid fa-circle" style="font-size: 6px;"></i> Live
+                Demo</span>
             </div>
             <div class="project-title-wrapper">
-              <div class="project-icon-box" style="background: rgba(16, 185, 129, 0.12); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.25);">
+              <div class="project-icon-box"
+                style="background: rgba(16, 185, 129, 0.12); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.25);">
                 <i class="fa-solid fa-cash-register"></i>
               </div>
               <h3 class="project-name">Warung Berkah POS (Aplikasi Kasir)</h3>
             </div>
             <p class="project-summary">
-              Aplikasi kasir (Point of Sale) dan pembukuan offline-first dengan Python + SQLite + LocalStorage fallback. Mendukung scan barcode, hold pesanan, pembayaran Tunai/QRIS/Kasbon, serta cetak struk thermal 58mm.
+              Aplikasi kasir (Point of Sale) dan pembukuan offline-first dengan Python + SQLite + LocalStorage fallback.
+              Mendukung scan barcode, hold pesanan, pembayaran Tunai/QRIS/Kasbon, serta cetak struk thermal 58mm.
             </p>
             <div class="project-impact">
-              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Mempercepat transaksi kasir harian, memantau omzet &amp; laba kotor (HPP) real-time, serta menagih kasbon pelanggan langsung via WhatsApp.
+              <i class="fa-solid fa-circle-check"></i> <strong>Dampak Bisnis:</strong> Mempercepat transaksi kasir
+              harian, memantau omzet &amp; laba kotor (HPP) real-time, serta menagih kasbon pelanggan langsung via
+              WhatsApp.
             </div>
             <div class="project-tags">
               <span class="tag"><i class="fa-brands fa-js" style="color: #f7df1e;"></i> JavaScript Offline-First</span>
               <span class="tag"><i class="fa-brands fa-python" style="color: #3776ab;"></i> Python &amp; SQLite</span>
               <span class="tag"><i class="fa-solid fa-receipt" style="color: #34d399;"></i> Struk Thermal 58mm</span>
-              <span class="tag"><i class="fa-solid fa-boxes-stacked" style="color: #fbbf24;"></i> Stok &amp; Kasbon WA</span>
+              <span class="tag"><i class="fa-solid fa-boxes-stacked" style="color: #fbbf24;"></i> Stok &amp; Kasbon
+                WA</span>
             </div>
           </div>
           <div class="project-links">
-            <a href="https://adlizainpribadi65-alt.github.io/Kasir-Warung-/" target="_blank" rel="noopener noreferrer" class="proj-link live">
+            <a href="https://adlizainpribadi65-alt.github.io/Kasir-Warung-/" target="_blank" rel="noopener noreferrer"
+              class="proj-link live">
               <i class="fa-solid fa-arrow-up-right-from-square"></i> Coba Demo Langsung
             </a>
-            <a href="https://github.com/adlizainpribadi65-alt/Kasir-Warung-" target="_blank" rel="noopener noreferrer" class="proj-link">
+            <a href="https://github.com/adlizainpribadi65-alt/Kasir-Warung-" target="_blank" rel="noopener noreferrer"
+              class="proj-link">
               <i class="fa-brands fa-github"></i> Source Code
             </a>
           </div>
@@ -3001,7 +3779,8 @@
       <div class="section-head">
         <span class="section-tag">Riset Ilmiah Terapan</span>
         <h2 class="section-title">Skripsi &amp; Implementasi Industri</h2>
-        <p class="section-desc">Karya ilmiah akhir pemenuhan gelar Sarjana Komputer di Universitas Bale Bandung yang memecahkan masalah penilaian SDM secara nyata.</p>
+        <p class="section-desc">Karya ilmiah akhir pemenuhan gelar Sarjana Komputer di Universitas Bale Bandung yang
+          memecahkan masalah penilaian SDM secara nyata.</p>
       </div>
 
       <div class="thesis-card spotlight-card">
@@ -3013,19 +3792,25 @@
             SISTEM PENDUKUNG KEPUTUSAN PENILAIAN KINERJA KARYAWAN BERBASIS AHP-SAW TERINTEGRASI SOP KEDISIPLINAN
           </h3>
           <div class="thesis-meta">
-            Penulis: <span>Adli Zain Pribadi, S.Kom.</span> &bull; Dosen Pembimbing: <span>Yudi Herdiana, M.T. &amp; Yusuf Muharam, M.Kom.</span>
+            Penulis: <span>Adli Zain Pribadi, S.Kom.</span> &bull; Dosen Pembimbing: <span>Yudi Herdiana, M.T. &amp;
+              Yusuf Muharam, M.Kom.</span>
             <br>
             Lokasi Studi Kasus: <span>Reegiolla The Shoes (Kec. Cimaung, Kab. Bandung)</span>
           </div>
 
           <div class="thesis-abstract">
-            <strong>Latar Belakang &amp; Solusi:</strong> Di banyak perusahaan skala berkembang, evaluasi kinerja staf sering menghadapi kendala subjektivitas penilai dan pencatatan manual yang lambat. Penelitian ini merancang solusi komputasi yang menggabungkan metode <em>Analytic Hierarchy Process (AHP)</em> untuk menentukan bobot kepentingan kriteria penilaian secara matematis, serta <em>Simple Additive Weighting (SAW)</em> untuk menghitung skor akhir setiap karyawan berdasarkan data absensi dan SOP kedisiplinan nyata.
+            <strong>Latar Belakang &amp; Solusi:</strong> Di banyak perusahaan skala berkembang, evaluasi kinerja staf
+            sering menghadapi kendala subjektivitas penilai dan pencatatan manual yang lambat. Penelitian ini merancang
+            solusi komputasi yang menggabungkan metode <em>Analytic Hierarchy Process (AHP)</em> untuk menentukan bobot
+            kepentingan kriteria penilaian secara matematis, serta <em>Simple Additive Weighting (SAW)</em> untuk
+            menghitung skor akhir setiap karyawan berdasarkan data absensi dan SOP kedisiplinan nyata.
           </div>
 
           <div class="thesis-highlights">
             <div class="thesis-point">
               <strong>1. Pembobotan Kriteria Konsisten</strong>
-              Menghilangkan bias penilaian melalui matriks perbandingan berpasangan AHP dengan rasio konsistensi &lt; 0.1.
+              Menghilangkan bias penilaian melalui matriks perbandingan berpasangan AHP dengan rasio konsistensi &lt;
+              0.1.
             </div>
             <div class="thesis-point">
               <strong>2. Perangkingan Akurat Berbasis SOP</strong>
@@ -3042,10 +3827,12 @@
           </div>
 
           <div class="mt-4 pt-3 border-top d-flex gap-3 flex-wrap">
-            <a href="https://adlizainpribadi65-alt.github.io/spk-karyawan-saw/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+            <a href="https://adlizainpribadi65-alt.github.io/spk-karyawan-saw/" target="_blank"
+              rel="noopener noreferrer" class="btn btn-accent">
               <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka Live Demo Aplikasi SPK Skripsi
             </a>
-            <a href="https://github.com/adlizainpribadi65-alt/spk-karyawan-saw" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <a href="https://github.com/adlizainpribadi65-alt/spk-karyawan-saw" target="_blank"
+              rel="noopener noreferrer" class="btn btn-secondary">
               <i class="fa-brands fa-github"></i> Repository GitHub
             </a>
           </div>
@@ -3058,11 +3845,12 @@
       <div class="section-head">
         <span class="section-tag">Riwayat Kerja &amp; Kontribusi</span>
         <h2 class="section-title">Pengalaman Kerja &amp; Praktik</h2>
-        <p class="section-desc">Rekam jejak pengalaman kerja langsung di lapangan, mencakup pengembangan sistem, pelayanan klien, dan operasional.</p>
+        <p class="section-desc">Rekam jejak pengalaman kerja langsung di lapangan, mencakup pengembangan sistem,
+          pelayanan klien, dan operasional.</p>
       </div>
 
       <div class="timeline-list">
-        
+
         <!-- Pengalaman 1: Reegiolla The Shoes -->
         <div class="timeline-row spotlight-card">
           <div class="timeline-inner timeline-date">2024 – 2026</div>
@@ -3071,9 +3859,12 @@
             <div class="timeline-org">Staf Aplikasi Inventori, Desain Kreatif &amp; Pengembang SPK Kinerja</div>
             <div class="timeline-desc">
               <ul>
-                <li>Merancang dan membangun aplikasi inventori produk guna memonitor keluar-masuk barang secara lebih teratur dan meminimalkan selisih stok.</li>
-                <li>Menerapkan Sistem Pendukung Keputusan (SPK) penilaian kinerja karyawan berbasis integrasi SOP kedisiplinan kerja untuk mempermudah evaluasi berkala oleh pimpinan.</li>
-                <li>Membuat materi visual dan materi promosi kreatif menggunakan Canva &amp; tools desain untuk mendukung penjualan produk.</li>
+                <li>Merancang dan membangun aplikasi inventori produk guna memonitor keluar-masuk barang secara lebih
+                  teratur dan meminimalkan selisih stok.</li>
+                <li>Menerapkan Sistem Pendukung Keputusan (SPK) penilaian kinerja karyawan berbasis integrasi SOP
+                  kedisiplinan kerja untuk mempermudah evaluasi berkala oleh pimpinan.</li>
+                <li>Membuat materi visual dan materi promosi kreatif menggunakan Canva &amp; tools desain untuk
+                  mendukung penjualan produk.</li>
               </ul>
             </div>
           </div>
@@ -3087,9 +3878,12 @@
             <div class="timeline-org">Freelance Web Developer &amp; Solusi Digital UMKM</div>
             <div class="timeline-desc">
               <ul>
-                <li>Membantu pelaku usaha UMKM dan klien personal membangun website E-Commerce, portal profil usaha, serta sistem undangan &amp; ucapan digital interaktif.</li>
-                <li>Menangani siklus pengembangan menyeluruh: penerjemahan kebutuhan klien, perancangan antarmuka (UI/UX), penulisan kode, hingga deployment ke hosting publik.</li>
-                <li>Memastikan website mudah diakses, ringan dibuka di smartphone, dan memiliki struktur navigasi yang ramah pengguna awam.</li>
+                <li>Membantu pelaku usaha UMKM dan klien personal membangun website E-Commerce, portal profil usaha,
+                  serta sistem undangan &amp; ucapan digital interaktif.</li>
+                <li>Menangani siklus pengembangan menyeluruh: penerjemahan kebutuhan klien, perancangan antarmuka
+                  (UI/UX), penulisan kode, hingga deployment ke hosting publik.</li>
+                <li>Memastikan website mudah diakses, ringan dibuka di smartphone, dan memiliki struktur navigasi yang
+                  ramah pengguna awam.</li>
               </ul>
             </div>
           </div>
@@ -3103,9 +3897,12 @@
             <div class="timeline-org">Staf Packing &amp; Quality Control (QC) Operasional</div>
             <div class="timeline-desc">
               <ul>
-                <li>Menjalankan prosedur pengemasan produk dengan standar kebersihan dan keamanan pangan yang ketat.</li>
-                <li>Melakukan pemeriksaan mutu (Quality Control) fisik kemasan sebelum proses distribusi ke ekspedisi, menjaga tingkat kepuasan pelanggan.</li>
-                <li>Terbiasa dengan target volume harian, kerja sama tim lini produksi, serta kepatuhan penuh terhadap SOP tempat kerja.</li>
+                <li>Menjalankan prosedur pengemasan produk dengan standar kebersihan dan keamanan pangan yang ketat.
+                </li>
+                <li>Melakukan pemeriksaan mutu (Quality Control) fisik kemasan sebelum proses distribusi ke ekspedisi,
+                  menjaga tingkat kepuasan pelanggan.</li>
+                <li>Terbiasa dengan target volume harian, kerja sama tim lini produksi, serta kepatuhan penuh terhadap
+                  SOP tempat kerja.</li>
               </ul>
             </div>
           </div>
@@ -3123,7 +3920,7 @@
       </div>
 
       <div class="timeline-list">
-        
+
         <!-- Perguruan Tinggi -->
         <div class="timeline-row spotlight-card">
           <div class="timeline-inner timeline-date">2022 – 2026</div>
@@ -3131,7 +3928,8 @@
             <h4>S1 Teknik Informatika (Sarjana Komputer)</h4>
             <div class="timeline-org">Universitas Bale Bandung (UNIBBA) &bull; Lulusan Tahun 2026</div>
             <div class="timeline-desc">
-              Fokus kurikulum pada Rekayasa Perangkat Lunak, Algoritma &amp; Pemrograman Terstruktur, Manajemen Basis Data Relasional, Sistem Pendukung Keputusan, dan Etika Rekayasa TI.
+              Fokus kurikulum pada Rekayasa Perangkat Lunak, Algoritma &amp; Pemrograman Terstruktur, Manajemen Basis
+              Data Relasional, Sistem Pendukung Keputusan, dan Etika Rekayasa TI.
             </div>
           </div>
         </div>
@@ -3168,13 +3966,17 @@
       <div class="section-head">
         <span class="section-tag"><i class="fa-solid fa-id-card"></i> Profil &amp; Kualifikasi</span>
         <h2 class="section-title">CV &amp; Rekapitulasi Keahlian</h2>
-        <p class="section-desc">Ringkasan profil profesional, keahlian teknis pemrograman web, manajemen database, serta perangkat lunak operasional yang siap langsung diterapkan pada alur kerja perusahaan.</p>
+        <p class="section-desc">Ringkasan profil profesional, keahlian teknis pemrograman web, manajemen database, serta
+          perangkat lunak operasional yang siap langsung diterapkan pada alur kerja perusahaan.</p>
         <div style="margin-top: 16px; display: flex; gap: 14px; flex-wrap: wrap; align-items: center;">
-          <a href="cv.html" target="_blank" class="btn btn-primary" style="font-size: 0.86rem; padding: 9px 18px; display: inline-flex; align-items: center; gap: 8px; border-radius: 8px;">
-            <i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> Buka CV Resmi Format Cetak (A4) <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem; margin-left: 2px;"></i>
+          <a href="cv.html" target="_blank" class="btn btn-primary"
+            style="font-size: 0.86rem; padding: 9px 18px; display: inline-flex; align-items: center; gap: 8px; border-radius: 8px;">
+            <i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> Buka CV Resmi Format Cetak (A4) <i
+              class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem; margin-left: 2px;"></i>
           </a>
           <span style="font-size: 0.82rem; color: var(--text-muted);">
-            <i class="fa-solid fa-circle-check" style="color: #10b981; margin-right: 4px;"></i> Terverifikasi S1 Teknik Informatika (S.Kom.)
+            <i class="fa-solid fa-circle-check" style="color: #10b981; margin-right: 4px;"></i> Terverifikasi S1 Teknik
+            Informatika (S.Kom.)
           </span>
         </div>
       </div>
@@ -3233,9 +4035,10 @@
           <i class="fa-solid fa-toolbox"></i> Aplikasi &amp; Perangkat Lunak Operasional Kantor
         </h3>
         <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;">
-          Siap bekerja menggunakan perangkat lunak pemrograman maupun administrasi data kantor tanpa perlu penyesuaian yang lama:
+          Siap bekerja menggunakan perangkat lunak pemrograman maupun administrasi data kantor tanpa perlu penyesuaian
+          yang lama:
         </p>
-        
+
         <div class="tools-grid">
           <!-- 1. VS Code -->
           <div class="tool-card spotlight-card">
@@ -3339,7 +4142,7 @@
       </div>
 
       <div class="certifications-grid">
-        
+
         <!-- Sertifikasi 1: Junior Web Development -->
         <div class="cert-card spotlight-card">
           <div class="cert-icon">
@@ -3349,12 +4152,14 @@
             <div class="cert-badge">Tahun Kelulusan 2026</div>
             <h4>Junior Web Development</h4>
             <p>
-              Menguji dan menstandarisasi kemampuan membangun arsitektur frontend web modern, penulisan kode terstruktur, integrasi antarmuka pengguna, keamanan data dasar, dan standar responsivitas di berbagai perangkat.
+              Menguji dan menstandarisasi kemampuan membangun arsitektur frontend web modern, penulisan kode
+              terstruktur, integrasi antarmuka pengguna, keamanan data dasar, dan standar responsivitas di berbagai
+              perangkat.
             </p>
           </div>
         </div>
 
-        <!-- Sertifikasi 2: TOEFL -->
+        <!-- Sertifikasi 2: TOEFL (British Council) -->
         <div class="cert-card spotlight-card">
           <div class="cert-icon">
             <i class="fa-solid fa-language"></i>
@@ -3363,7 +4168,8 @@
             <div class="cert-badge">Tahun 2026</div>
             <h4>TOEFL (Test of English as a Foreign Language)</h4>
             <p>
-              Standarisasi kemahiran bahasa Inggris untuk pemahaman dokumentasi teknis rekayasa perangkat lunak internasional, komunikasi kerja tertulis, dan kolaborasi profesional.
+              Standarisasi kemahiran bahasa Inggris untuk pemahaman dokumentasi teknis rekayasa perangkat lunak
+              internasional, komunikasi kerja tertulis, dan kolaborasi profesional.
             </p>
           </div>
         </div>
@@ -3376,7 +4182,8 @@
       <div class="contact-card">
         <h3>Siap Memberikan Kontribusi Terbaik untuk Perusahaan Anda</h3>
         <p>
-          Saya aktif mencari peluang kerja purnawaktu (Full-Time), kontrak, maupun proyek sistem informasi operasional. Berkas lamaran, CV, dan surat pengantar siap dikirimkan segera.
+          Saya aktif mencari peluang kerja purnawaktu (Full-Time), kontrak, maupun proyek sistem informasi operasional.
+          Berkas lamaran, CV, dan surat pengantar siap dikirimkan segera.
         </p>
         <div class="contact-buttons-wrap">
           <a href="mailto:adlizainpribadi65@gmail.com" class="btn btn-primary">
@@ -3389,14 +4196,17 @@
             <i class="fa-regular fa-copy"></i>
             <span id="copyBtnText">adlizainpribadi65@gmail.com</span>
           </button>
-          <a href="https://github.com/adlizainpribadi65-alt" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+          <a href="https://github.com/adlizainpribadi65-alt" target="_blank" rel="noopener noreferrer"
+            class="btn btn-secondary">
             <i class="fa-brands fa-github"></i> Kunjungi GitHub
           </a>
         </div>
       </div>
     </section>
 
-  </main>
+      </main>
+    </div>
+  </div>
 
   <!-- TOMBOL KEMBALI KE ATAS -->
   <button class="back-to-top" id="backToTop" onclick="scrollToTop()" title="Kembali ke Atas">
@@ -3427,7 +4237,7 @@
       const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
       const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
       const scrolled = (winScroll / height) * 100;
-      
+
       if (scrollProgressBar) {
         scrollProgressBar.style.width = scrolled + '%';
       }
@@ -3487,7 +4297,7 @@
     function typeEffect() {
       if (!typeTarget) return;
       const currentWord = words[wordIndex];
-      
+
       if (isDeleting) {
         typeTarget.innerText = currentWord.substring(0, charIndex - 1);
         charIndex--;
@@ -3688,6 +4498,31 @@
         applyTheme(isLight ? 'dark' : 'light');
       });
     }
+
+    // 10. BENTO PILL NAV ACTIVE STATE
+    const bentoNavItems = document.querySelectorAll('.bento-nav-item');
+    bentoNavItems.forEach(item => {
+      item.addEventListener('click', () => {
+        bentoNavItems.forEach(n => n.classList.remove('active'));
+        item.classList.add('active');
+      });
+    });
+
+    const bentoSections = ['about', 'projects', 'thesis', 'experience', 'skills', 'contact'];
+    window.addEventListener('scroll', () => {
+      let current = 'about';
+      bentoSections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= 200) current = id;
+        }
+      });
+      bentoNavItems.forEach(n => {
+        n.classList.toggle('active', n.dataset.nav === current);
+      });
+    }, { passive: true });
   </script>
 </body>
+
 </html>
